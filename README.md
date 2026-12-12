@@ -1,0 +1,17 @@
+# Học tiếng Trung: HSK 5 lên HSK 7-9
+
+Web app tự học tiếng Trung theo đề cương HSK 3.0 (新版HSK考试大纲, 11/2025).
+
+## Có gì trong app
+
+- Lộ trình 3 giai đoạn: củng cố HSK 5, HSK 6, HSK 7-9 (khoảng 15 từ/ngày, 6 ngày/tuần).
+- Kho từ đầy đủ theo đề cương mới (`words.json`): HSK 5 có 1.579 từ, HSK 6 có 1.777 từ, HSK 7-9 có 5.562 từ.
+- Ôn tập lặp lại ngắt quãng kiểu SM-2, chấm 3 mức Quên, Nhớ, Dễ, có thẻ hai chiều.
+- Sổ lỗi sai tự động và chức năng lọc nhanh những từ đã biết.
+- Bài học có ngữ pháp, luyện tập, luyện nghe dài và luyện nói (shadowing).
+
+## Chạy thử
+
+Mở `index.html` qua một web server, ví dụ `python3 -m http.server`, hoặc bật GitHub Pages cho repo.
+
+Tiến độ được lưu trong trình duyệt (localStorage). Các tính năng dùng Claude (nghĩa tiếng Việt, chữa bài viết và bài nói, bài đọc soạn theo từ đã học) chỉ chạy khi mở app trên claude.ai.
