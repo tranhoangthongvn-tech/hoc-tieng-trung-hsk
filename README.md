@@ -19,3 +19,8 @@ Dữ liệu nét chữ trong `strokes/` lấy từ hanzi-writer-data / Make Me a
 Mở `index.html` qua một web server, ví dụ `python3 -m http.server`, hoặc bật GitHub Pages cho repo.
 
 Tiến độ được lưu trong trình duyệt (localStorage). Các tính năng dùng Claude (nghĩa tiếng Việt, chữa bài viết và bài nói, bài đọc soạn theo từ đã học) chỉ chạy khi mở app trên claude.ai.
+
+## Cập nhật v14
+- Mỗi từ trong Kho từ có nghĩa tiếng Việt (CVDICT của Phong Phan, CC BY-SA 4.0) và âm Hán Việt (bảng phiên âm của dự án chinese-hanviet-cognates).
+- Mục Luyện thêm có: Ôn từ bằng câu điền, Thư viện 30 bài đọc theo cấp (`readings.json`), Nghe chép chính tả 听写, Phân tích điểm yếu.
+- Tiếng Quảng Đông: 60 bài trong 10 chặng (480 từ), nhập vai với Claude (8 tình huống, chỉ chạy trên claude.ai), bài chuyển câu Phổ thông sang Quảng Đông (40 câu).

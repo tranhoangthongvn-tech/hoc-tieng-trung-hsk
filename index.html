@@ -6,7 +6,7 @@
 .sieve button.on{background:linear-gradient(135deg,#14b87a,#38d39f);color:#fff;border-color:transparent;transform:scale(1.05)}
 </style></head><body>
 <title>Lộ trình HSK 5–9</title>
-<meta name="claude:search" content="Ứng dụng tự học tiếng Trung từ HSK 5 lên HSK 7-9 theo đề cương HSK 3.0. Người học có bài học hằng ngày, thẻ ôn lặp lại ngắt quãng, kho từ, ngữ pháp, luyện nghe, nói, viết chữ, dịch và thi thử có tính giờ. Có thêm khóa tiếng Quảng Đông (粵語) với Jyutping, hội thoại và thanh điệu. Giao diện tươi sáng, thẻ chữ Hán trên ô điền cách.">
+<meta name="claude:search" content="Ứng dụng tự học tiếng Trung từ HSK 5 lên HSK 7-9 theo đề cương HSK 3.0. Người học có bài học hằng ngày, thẻ ôn lặp lại ngắt quãng, kho từ, ngữ pháp, luyện nghe, nói, viết chữ, dịch và thi thử có tính giờ. Mỗi từ có nghĩa tiếng Việt và âm Hán Việt. Có câu điền, thư viện 30 bài đọc theo cấp, nghe chép chính tả và phân tích điểm yếu. Có thêm khóa tiếng Quảng Đông (粵語) 60 bài với Jyutping, hội thoại, nhập vai với Claude và bài chuyển câu Phổ thông sang Quảng Đông. Giao diện tươi sáng, thẻ chữ Hán trên ô điền cách.">
 <meta name="claude:viewport-fit-sides" content="cover">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;700;800&family=Noto+Serif+SC:wght@500;700&display=swap" rel="stylesheet">
@@ -325,6 +325,19 @@ textarea.code{font:13px/1.4 ui-monospace,monospace;min-height:90px;margin-top:12
 label.btn{display:inline-flex;align-items:center}
 @media(max-width:560px){.kpis{grid-template-columns:repeat(2,minmax(0,1fr))}.pl{grid-template-columns:minmax(0,1fr) auto}.pl .track{grid-column:1/-1;order:3}.gi{grid-template-columns:minmax(0,1fr)}.gi .mk{justify-self:start}.bars{gap:2px}.nav button{padding:4px 2px}}
 
+.flash .hv{font-size:15px;color:var(--gold);margin-top:2px;letter-spacing:.02em}
+.hvt{color:var(--gold);font-size:13px;font-weight:600}
+.ysn.s5{background:linear-gradient(135deg,#14b87a,#0bb3a0)}.ysn.s6{background:linear-gradient(135deg,#3d7bff,#14b87a)}.ysn.s7{background:linear-gradient(135deg,#c06cff,#ff5a3c)}.ysn.s8{background:linear-gradient(135deg,#ffb020,#ff9f43)}.ysn.s9{background:linear-gradient(135deg,#e8432a,#7b5cff)}
+.cz{font-size:clamp(20px,3.6vw,26px);line-height:1.7}
+.rdp{line-height:2}.rdp span{cursor:pointer;border-radius:6px;transition:background .2s}.rdp span:hover{background:var(--redsoft)}
+.dtres{font-size:22px;line-height:1.8}.dtres mark{background:var(--redsoft);color:var(--red);border-radius:4px;padding:0 2px}
+#dtIn,#ytIn,#ycIn{width:100%;min-height:76px;font-size:20px;padding:12px 14px;border-radius:14px;border:1.5px solid var(--line);background:var(--panel);color:var(--ink);margin:12px 0 4px}
+.chat{display:flex;flex-direction:column;gap:10px;margin:16px 0}
+.chat .cb,.chat .cu{max-width:86%;padding:10px 14px;border-radius:16px;box-shadow:var(--shadow)}
+.chat .cb{align-self:flex-start;background:var(--panel);border:1px solid var(--line);border-bottom-left-radius:4px}
+.chat .cu{align-self:flex-end;background:var(--jadesoft);border-bottom-right-radius:4px}
+.chat p{margin:2px 0}.chat .fix{margin-top:6px;padding-top:6px;border-top:1px dashed var(--line);color:var(--red)}
+.lvprog.wk .pl{margin:8px 0}
 #ynav{display:none}
 :root[data-lang=yue] #nav{display:none}:root[data-lang=yue] #ynav{display:flex}
 #ynav button .g{--gc:#0bb3a0}#ynav button[data-ynav=review] .g{--gc:var(--c2)}#ynav button[data-ynav=words] .g{--gc:var(--v6a)}#ynav button[data-ynav=sound] .g{--gc:var(--c4)}
@@ -384,7 +397,7 @@ label.btn{display:inline-flex;align-items:center}
   <span class="sync" id="sync">Đang tải tiến độ…</span>
 </div></header>
 <main class="wrap" id="app"></main>
-<footer class="wrap">Từ vựng và ngữ pháp theo đề cương thi 新版HSK考试大纲 (Trung tâm Hợp tác Giao lưu Ngôn ngữ Trung Quốc - Nước ngoài, 11/2025), dùng cho kỳ thi HSK 3.0 từ 13/12/2026: đủ từ mới HSK 5, 6, 7-9 trong Kho từ và 321 điểm ngữ pháp trong mục Luyện. Dữ liệu nét chữ: Make Me a Hanzi / hanzi-writer-data (Arphic Public License).</footer>
+<footer class="wrap">Từ vựng và ngữ pháp theo đề cương thi 新版HSK考试大纲 (Trung tâm Hợp tác Giao lưu Ngôn ngữ Trung Quốc - Nước ngoài, 11/2025), dùng cho kỳ thi HSK 3.0 từ 13/12/2026: đủ từ mới HSK 5, 6, 7-9 trong Kho từ và 321 điểm ngữ pháp trong mục Luyện. Dữ liệu nét chữ: Make Me a Hanzi / hanzi-writer-data (Arphic Public License). Nghĩa tiếng Việt: CVDICT của Phong Phan (CC BY-SA 4.0). Âm Hán Việt: dự án chinese-hanviet-cognates.</footer>
 
 <script>
 {
@@ -447,8 +460,8 @@ const allWords=LK.flatMap(l=>W[l]);
 
 /* ---------- storage: per-person db doc, browser storage as fallback ---------- */
 function setSync(t){$("sync").textContent=t}
-function merge(v){if(!v||typeof v!=="object")return;S={done:v.lessons||{},cards:v.cards||{},hist:Array.isArray(v.hist)?v.hist:[],notes:v.notes||{},daily:+v.daily||15,bankLv:v.bankLv||"5",newLog:v.newLog||null,err:v.err||{},days:v.days||{},gram:v.gram||{},mock:Array.isArray(v.mock)?v.mock:[],trn:+v.trn||0,wr:+v.wr||0,lang:v.lang==="yue"?"yue":"zh",yue:v.yue&&typeof v.yue==="object"?v.yue:{done:{},cards:{}},vi:S.vi||{}}}
-function snapshot(){return {v:3,lessons:S.done,cards:S.cards,hist:S.hist.slice(0,80),notes:S.notes,daily:S.daily,bankLv:S.bankLv,newLog:S.newLog,err:S.err||{},days:S.days||{},gram:S.gram||{},mock:S.mock||[],trn:S.trn||0,wr:S.wr||0,lang:S.lang||"zh",yue:S.yue||{done:{},cards:{}}}}
+function merge(v){if(!v||typeof v!=="object")return;S={done:v.lessons||{},cards:v.cards||{},hist:Array.isArray(v.hist)?v.hist:[],notes:v.notes||{},daily:+v.daily||15,bankLv:v.bankLv||"5",newLog:v.newLog||null,err:v.err||{},days:v.days||{},gram:v.gram||{},mock:Array.isArray(v.mock)?v.mock:[],trn:+v.trn||0,wr:+v.wr||0,lang:v.lang==="yue"?"yue":"zh",yue:v.yue&&typeof v.yue==="object"?v.yue:{done:{},cards:{}},acc:v.acc||{},gerr:v.gerr||{},rd:v.rd||{},vi:S.vi||{}}}
+function snapshot(){return {v:3,lessons:S.done,cards:S.cards,hist:S.hist.slice(0,80),notes:S.notes,daily:S.daily,bankLv:S.bankLv,newLog:S.newLog,err:S.err||{},days:S.days||{},gram:S.gram||{},mock:S.mock||[],trn:S.trn||0,wr:S.wr||0,lang:S.lang||"zh",yue:S.yue||{done:{},cards:{}},acc:S.acc||{},gerr:S.gerr||{},rd:S.rd||{}}}
 function save(){
   const data=JSON.stringify(snapshot());
   try{localStorage.setItem("hsk59",data);localStorage.setItem("hsk59vi",JSON.stringify(S.vi||{}))}catch(e){}
@@ -590,7 +603,7 @@ function nextStep(){L.si++;L.ci=0;L.flip=false;L.quiz=null;if(L.si>=L.steps.leng
 function nextIvl(hz,g){const c=S.cards[hz]||{};const i=c.ivl!=null?c.ivl:(c.b?GAP[c.b]:0),e=c.e||2.5;const d=g===1?(i?Math.max(i+1,Math.round(i*e)):1):(i?Math.max(i+2,Math.round(i*e*1.3)):4);return d>=30?Math.round(d/30)+" tháng":d+" ngày"}
 function flashHTML(w,i,n,label){
   const rv=L.rev&&!L.flip;
-  return `<div class="flash${L.flip?' flip':''}${rv?' rev':''}" id="flash" tabindex="0" role="button" aria-label="Lật thẻ"><span class="cnt">${label} ${i+1}/${n}${L.rev?' · chiều Việt → Trung':''}</span><div>${rv?`<div class="vi" style="font-size:26px;font-weight:700">${esc(w[2])}</div><div class="ex">Nói to hoặc viết ra giấy chữ Hán của từ này</div>`:`<div class="hz zh">${esc(w[0])}</div>${L.flip?`<div class="py">${esc(w[1])}</div><div class="vi">${esc(w[2])}</div><div class="ex zh">${esc(w[3])}</div>`:""}`}</div><span class="hint">${L.flip?"Bạn nhớ từ này ở mức nào?":rv?"Nghĩ ra chữ Hán rồi bấm để kiểm tra":"Bấm để lật thẻ"}</span></div>
+  return `<div class="flash${L.flip?' flip':''}${rv?' rev':''}" id="flash" tabindex="0" role="button" aria-label="Lật thẻ"><span class="cnt">${label} ${i+1}/${n}${L.rev?' · chiều Việt → Trung':''}</span><div>${rv?`<div class="vi" style="font-size:26px;font-weight:700">${esc(w[2])}</div><div class="ex">Nói to hoặc viết ra giấy chữ Hán của từ này</div>`:`<div class="hz zh">${esc(w[0])}</div>${L.flip?`<div class="py">${esc(w[1])}</div>${hvOf(w[0])?`<div class="hv">Hán Việt: ${esc(hvOf(w[0]))}</div>`:""}<div class="vi">${esc(w[2])}</div><div class="ex zh">${esc(w[3])}</div>`:""}`}</div><span class="hint">${L.flip?"Bạn nhớ từ này ở mức nào?":rv?"Nghĩ ra chữ Hán rồi bấm để kiểm tra":"Bấm để lật thẻ"}</span></div>
   <div class="row"><button class="say" data-say="${esc(w[0])}">🔊 Từ</button><button class="say" data-say="${esc(w[3])}">🔊 Câu ví dụ</button></div>
   <div class="row">${L.flip?`<button class="btn g0" data-rate="0" style="flex:1">Quên<small>ôn lại ngay</small></button><button class="btn g1" data-rate="1" style="flex:1">Nhớ<small>${nextIvl(w[0],1)}</small></button><button class="btn g2" data-rate="2" style="flex:1">Dễ<small>${nextIvl(w[0],2)}</small></button>`:`<button class="btn pri" data-flip style="flex:1">Lật thẻ</button>`}</div>`;
 }
@@ -703,7 +716,7 @@ function reviewClick(e){
 const BANK={"5":[],"6":[],"79":[]};let bankReady=false;
 const WMAP={};allWords.forEach(w=>WMAP[w[0]]=w);
 fetch("words.json").then(r=>r.json()).then(d=>{BANK["5"]=d["5"];BANK["6"]=d["6"];BANK["79"]=d["7"];
-  LK.forEach(l=>BANK[l].forEach(x=>{if(!WMAP[x[0]])WMAP[x[0]]=[x[0],x[1],x[2],""]}));bankReady=true;if(view.name==="home"||view.name==="bank")render2()}).catch(()=>{});
+  LK.forEach(l=>BANK[l].forEach(x=>{if(!WMAP[x[0]])WMAP[x[0]]=[x[0],x[1],x[3]||x[2],"",x[4]||""]}));bankReady=true;hvBuilt=false;if(view.name==="home"||view.name==="bank")render2()}).catch(()=>{});
 function render2(){if(view.name==="bank")renderBank();else if(view.name==="home")renderHome()}
 const viOf=w=>(S.vi&&S.vi[w[0]])||"";
 const cardOf=hz=>{const w=WMAP[hz]||[hz,"","",""];const v=S.vi&&S.vi[hz];return [w[0],(v&&v.py)||w[1],(v&&v.m)||w[2]||"(bấm Nghĩa tiếng Việt)",(v&&v.ex)||w[3]||""]};
@@ -729,7 +742,7 @@ function openBank(){BK={lv:S.bankLv||curPhase().l,q:"",n:60};view.name="bank";re
 function renderBank(){
   const l=BK.lv,all=BANK[l],q=BK.q.trim().toLowerCase();
   const learnt=all.filter(x=>S.cards[x[0]]).length,known=all.filter(x=>(S.cards[x[0]]||{}).b>=3).length;
-  const list=q?all.filter(x=>x[0].includes(BK.q.trim())||x[1].toLowerCase().replace(/[āáǎà]/g,"a").replace(/[ēéěè]/g,"e").replace(/[īíǐì]/g,"i").replace(/[ōóǒò]/g,"o").replace(/[ūúǔù]/g,"u").replace(/[ǖǘǚǜ]/g,"ü").includes(q)||x[2].toLowerCase().includes(q)||viOf(x).m?.toLowerCase().includes(q)):all;
+  const list=q?all.filter(x=>x[0].includes(BK.q.trim())||x[1].toLowerCase().replace(/[āáǎà]/g,"a").replace(/[ēéěè]/g,"e").replace(/[īíǐì]/g,"i").replace(/[ōóǒò]/g,"o").replace(/[ūúǔù]/g,"u").replace(/[ǖǘǚǜ]/g,"ü").includes(q)||x[2].toLowerCase().includes(q)||(x[3]||"").toLowerCase().includes(q)||(x[4]||"").includes(q)||viOf(x).m?.toLowerCase().includes(q)):all;
   const shown=list.slice(0,BK.n);
   const daily=S.daily||15,days=Math.ceil((all.length-learnt)/daily);
   app.innerHTML=`<h1 style="margin-top:22px">Kho từ vựng</h1>
@@ -740,11 +753,11 @@ function renderBank(){
       <div><h3 style="margin:0">Mỗi ngày học <select id="daily" style="font:inherit;font-weight:700;border-radius:8px;padding:4px 6px">${[10,15,20,25,30,40].map(n=>`<option ${n===daily?"selected":""}>${n}</option>`).join("")}</select> từ mới ${LV[l].name}</h3>
       <span class="muted" style="font-size:14px">Đã học ${learnt}/${all.length} · đã thuộc ${known} · còn khoảng ${days} ngày để học hết cấp này</span></div>
       <button class="btn" id="sieve" ${bankReady?"":"disabled"}>⚡ Lọc nhanh từ đã biết</button><button class="btn pri" id="startNew" ${bankReady?"":"disabled"}>▶ Học ${Math.max(0,daily-newToday())||5} từ mới</button></div></div>
-  <input id="bq" type="search" placeholder="Tìm chữ Hán, pinyin (không dấu) hoặc nghĩa…" value="${esc(BK.q)}" style="width:100%;font:16px inherit;padding:12px 14px;border-radius:14px;border:1.5px solid var(--line);background:var(--panel);color:var(--ink);margin:14px 0 8px">
+  <input id="bq" type="search" placeholder="Tìm chữ Hán, pinyin (không dấu), âm Hán Việt hoặc nghĩa…" value="${esc(BK.q)}" style="width:100%;font:16px inherit;padding:12px 14px;border-radius:14px;border:1.5px solid var(--line);background:var(--panel);color:var(--ink);margin:14px 0 8px">
   ${bankReady?"":`<p class="muted">Đang tải kho từ…</p>`}
-  <div class="plan bank">${shown.map(x=>{const c=S.cards[x[0]],v=viOf(x);return `<div class="brow"><span class="zh bh">${esc(x[0])}</span><span><span class="bp">${esc((v&&v.py)||x[1]||"")}</span><br><span class="bm">${esc((v&&v.m)||x[2]||"")}</span>${v&&v.m&&x[2]?`<small class="muted"> · ${esc(x[2])}</small>`:""}</span><span class="bt">${c?(c.b>=3?'<span class="tag">Thuộc</span>':'<span class="tag n">Đang học</span>'):""}<button class="say" data-say="${esc(x[0])}">🔊</button>${v?"":`<button class="say" data-vi="${esc(x[0])}">Nghĩa Việt</button>`}</span></div>`}).join("")}</div>
+  <div class="plan bank">${shown.map(x=>{const c=S.cards[x[0]],v=viOf(x);return `<div class="brow"><span class="zh bh">${esc(x[0])}</span><span><span class="bp">${esc((v&&v.py)||x[1]||"")}</span>${x[4]?` <span class="hvt">${esc(x[4])}</span>`:""}<br><span class="bm">${esc((v&&v.m)||x[3]||x[2]||"")}</span>${x[2]?`<small class="muted"> · ${esc(x[2])}</small>`:""}</span><span class="bt">${c?(c.b>=3?'<span class="tag">Thuộc</span>':'<span class="tag n">Đang học</span>'):""}<button class="say" data-say="${esc(x[0])}">🔊</button>${v||x[3]?"":`<button class="say" data-vi="${esc(x[0])}">Nghĩa Việt</button>`}</span></div>`}).join("")}</div>
   ${list.length>shown.length?`<div class="row"><button class="btn" id="more">Xem thêm (${list.length-shown.length})</button></div>`:""}
-  <p class="muted" style="font-size:13px">Pinyin và nghĩa tiếng Anh lấy từ bộ dữ liệu mở complete-hsk-vocabulary (CC-CEDICT). Nghĩa tiếng Việt do Claude bổ sung khi bạn học hoặc bấm “Nghĩa Việt”, nên hãy đối chiếu từ điển khi cần.</p>`;
+  <p class="muted" style="font-size:13px">Pinyin và nghĩa tiếng Anh: complete-hsk-vocabulary (CC-CEDICT). Nghĩa tiếng Việt: từ điển mở CVDICT của Phong Phan (CC BY-SA 4.0), rút gọn tối đa 3 nghĩa. Âm Hán Việt: bảng phiên âm trong dự án chinese-hanviet-cognates. Một số từ có thể lệch nghĩa trong ngữ cảnh, hãy đối chiếu câu ví dụ.</p>`;
   const bq=$("bq");bq.addEventListener("input",()=>{BK.q=bq.value;BK.n=60;const pos=bq.selectionStart;renderBank();const nb=$("bq");nb.focus();try{nb.setSelectionRange(pos,pos)}catch(e){}});
   $("daily").addEventListener("change",e=>{S.daily=+e.target.value;save();renderBank()});
 }
@@ -999,15 +1012,19 @@ const lvTabs=()=>`<div class="lvtabs">${["5","6","79"].map(l=>`<button data-plv=
 const backBtn=`<div class="lhead"><button class="back" data-px="hub">← Luyện thêm</button></div>`;
 function renderMore(){
   const s=PX.sub;
-  if(s==="gram")return renderGram();if(s==="gq")return renderGQ();if(s==="mock")return renderMock();if(s==="write")return renderWrite();if(s==="trans")return renderTrans();if(s==="stats")return renderStats();
+  if(s==="gram")return renderGram();if(s==="gq")return renderGQ();if(s==="mock")return renderMock();if(s==="write")return renderWrite();if(s==="trans")return renderTrans();if(s==="stats")return renderStats();if(s==="cloze")return renderCloze();if(s==="read")return renderRead();if(s==="dict")return renderDict();if(s==="weak")return renderWeak();
   const gm=["5","6","79"].map(l=>GR[l].filter((g,i)=>S.gram&&S.gram[gid(l,i)]).length),gt=["5","6","79"].map(l=>GR[l].length);
   const last=(S.mock||[]).slice(-1)[0];
   const T=[["gram","法","Ngữ pháp đầy đủ",grReady?`${gm.reduce((a,b)=>a+b,0)}/${gt.reduce((a,b)=>a+b,0)} điểm đã nắm`:"Đang tải…","t1"],
     ["mock","考","Thi thử HSK 3.0",last?`Lần gần nhất: ${Math.round(last.sc*100/last.tot)}%`:"25 câu · 30 phút","t2"],
     ["write","写","Luyện viết chữ",`${S.wr||0} chữ đã viết`,"t3"],
     ["trans","译","Luyện dịch",`${S.trn||0} câu đã dịch`,"t4"],
+    ["cloze","填","Ôn từ bằng câu điền",`${(S.acc&&S.acc.cz)?S.acc.cz[1]:0} câu đã làm`,"t2"],
+    ["read","读","Thư viện bài đọc",`${Object.keys(S.rd||{}).length}/30 bài đã đọc`,"t3"],
+    ["dict","听","Nghe chép chính tả","10 câu mỗi lượt","t4"],
+    ["weak","弱","Phân tích điểm yếu","Biết nên luyện gì trước","t1"],
     ["stats","绩","Tiến độ & sao lưu",`Chuỗi ${streak()} ngày`,"t5"]];
-  app.innerHTML=`<div class="hello"><div><h1>Luyện thêm</h1><p class="muted">Ngữ pháp theo đề cương, thi thử, viết chữ, dịch và theo dõi tiến độ.</p></div><div class="streak"><b>${streak()}</b><small>ngày liên tiếp</small></div></div>
+  app.innerHTML=`<div class="hello"><div><h1>Luyện thêm</h1><p class="muted">Ngữ pháp, thi thử, viết chữ, dịch, câu điền, bài đọc, nghe chép và phân tích điểm yếu.</p></div><div class="streak"><b>${streak()}</b><small>ngày liên tiếp</small></div></div>
   <div class="tiles px">${T.map(t=>`<button class="tile ${t[4]}" data-px="${t[0]}"><span class="ic zh">${t[1]}</span><b>${t[2]}</b><small>${t[3]}</small></button>`).join("")}</div>`;
 }
 
@@ -1024,7 +1041,7 @@ function renderGram(){
   ${grReady?"":'<p class="muted">Đang tải ngữ pháp…</p>'}
   <div class="glist">${rows.map(([g,i])=>{const ok=S.gram&&S.gram[gid(l,i)];return `<div class="gi${ok?" ok":""}"><div><span class="tag n">${esc(g[0])}</span><h3 class="zh">${esc(g[1])}</h3><p>${esc(g[2])}</p><p class="zh eg2">${esc(g[3])} <button class="say" data-say="${esc(g[3])}" aria-label="Nghe">🔊</button></p><p class="muted">${esc(g[4])}</p></div><button class="mk" data-gmk="${i}" aria-pressed="${!!ok}">${ok?"✓ Đã nắm":"Đánh dấu đã nắm"}</button></div>`}).join("")}</div>`;
 }
-function buildGQ(l){const list=GR[l];if(!list.length)return [];const idx=shuffle(list.map((g,i)=>i)).slice(0,10);
+function buildGQ(l,only){const list=GR[l];if(!list.length)return [];const idx=only&&only.length?shuffle(only):shuffle(list.map((g,i)=>i)).slice(0,10);
   return idx.map(i=>{const g=list[i],k=g[5];const same=shuffle(list.filter((h,j)=>j!==i&&h[5]!==k&&h[0]===g[0]).map(h=>h[5]));const other=shuffle(list.filter((h,j)=>j!==i&&h[5]!==k).map(h=>h[5]));const ds=[...new Set([...same,...other])].filter(x=>x!==k).slice(0,3);
     const opts=shuffle([k,...ds]);return {i,q:g[3].replace(k,"＿＿"),opts,a:opts.indexOf(k),g}})}
 function renderGQ(){
@@ -1042,16 +1059,16 @@ function renderGQ(){
 
 /* ---- thi thử ---- */
 let mockT=null;function stopTimer(){clearInterval(mockT);mockT=null}
-const vocabMeaning=x=>{const v=S.vi&&S.vi[x[0]];return (v&&v.m)||x[2]||""};
+const vocabMeaning=x=>{const v=S.vi&&S.vi[x[0]];return (v&&v.m)||x[3]||x[2]||""};
 function chunkify(s){const body=s.replace(/[。！？!?]$/,"");const parts=body.split(/(?<=[，、；：])/);const out=[];
   parts.forEach(p=>{const ch=[...p];let i=0;while(i<ch.length){let n=ch.length-i<=4?ch.length-i:(Math.random()<.5?2:3);out.push(ch.slice(i,i+n).join(""));i+=n}});return out}
 function buildMock(l){
   const gl=shuffle(GR[l]),bank=BANK[l].filter(x=>x[2]),items=[];
-  gl.slice(0,6).forEach((g,i)=>{const wrong=shuffle(GR[l].filter(h=>h!==g)).slice(0,3).map(h=>h[4]);const opts=shuffle([g[4],...wrong]);items.push({s:"Nghe",t:"listen",zh:g[3],opts,a:opts.indexOf(g[4]),ex:g[2]})});
-  shuffle(bank).slice(0,6).forEach(x=>{const wrong=shuffle(bank.filter(y=>y!==x)).slice(0,3).map(vocabMeaning);const opts=shuffle([vocabMeaning(x),...wrong]);items.push({s:"Đọc",t:"mc",q:`Từ <b class="zh">${esc(x[0])}</b> có nghĩa là gì?`,opts,a:opts.indexOf(vocabMeaning(x)),ex:`${x[0]} (${x[1]}): ${vocabMeaning(x)}`})});
-  buildGQ(l).slice(0,6).forEach(q=>items.push({s:"Đọc",t:"mc",q:`Chọn từ điền vào chỗ trống:<br><span class="zh big2">${esc(q.q)}</span>`,opts:q.opts,a:q.a,zh:1,ex:`${q.g[1]}: ${q.g[2]}`}));
+  gl.slice(0,6).forEach((g,i)=>{const wrong=shuffle(GR[l].filter(h=>h!==g)).slice(0,3).map(h=>h[4]);const opts=shuffle([g[4],...wrong]);items.push({s:"Nghe",t:"listen",zh:g[3],opts,a:opts.indexOf(g[4]),ex:g[2],gi:gid(l,GR[l].indexOf(g))})});
+  shuffle(bank).slice(0,6).forEach(x=>{const wrong=shuffle(bank.filter(y=>y!==x)).slice(0,3).map(vocabMeaning);const opts=shuffle([vocabMeaning(x),...wrong]);items.push({s:"Đọc",t:"mc",q:`Từ <b class="zh">${esc(x[0])}</b> có nghĩa là gì?`,opts,a:opts.indexOf(vocabMeaning(x)),ex:`${x[0]} (${x[1]}): ${vocabMeaning(x)}`,hz:x[0]})});
+  buildGQ(l).slice(0,6).forEach(q=>items.push({s:"Đọc",t:"mc",q:`Chọn từ điền vào chỗ trống:<br><span class="zh big2">${esc(q.q)}</span>`,opts:q.opts,a:q.a,zh:1,ex:`${q.g[1]}: ${q.g[2]}`,gi:gid(l,q.i)}));
   const rd=R[l];if(rd&&rd.q)rd.q.forEach(q=>items.push({s:"Đọc",t:"read",p:rd.p,q:esc(q[0]),opts:q[1],a:q[2],zh:1,ex:"Đọc kỹ lại đoạn văn."}));
-  gl.slice(6,10).forEach(g=>{const c=chunkify(g[3]);items.push({s:"Viết",t:"order",ans:g[3].replace(/[。！？!?]$/,""),chunks:shuffle(c.map((x,i)=>({x,i}))),pick:[],ex:g[3]})});
+  gl.slice(6,10).forEach(g=>{const c=chunkify(g[3]);items.push({s:"Viết",t:"order",ans:g[3].replace(/[。！？!?]$/,""),chunks:shuffle(c.map((x,i)=>({x,i}))),pick:[],ex:g[3],gi:gid(l,GR[l].indexOf(g))})});
   const ws=shuffle(BANK[l]).slice(0,4).map(x=>x[0]);items.push({s:"Viết",t:"essay",words:ws,txt:""});
   return items;
 }
@@ -1083,7 +1100,7 @@ function renderMock(){
 }
 const answered=x=>x.t==="order"?x.pick.length===x.chunks.length:x.t==="essay"?!!x.txt.trim():x.pick!=null;
 async function finishMock(){const M=PX.mk;if(!M||M.done)return;stopTimer();M.done=true;
-  let sc=0,tot=0;const sec={};M.items.forEach(x=>{if(x.t==="essay")return;tot++;const ok=x.t==="order"?x.pick.map(p=>x.chunks[p].x).join("")===x.ans:x.pick===x.a;x.ok=ok;if(ok)sc++;sec[x.s]=sec[x.s]||[0,0];sec[x.s][1]++;if(ok)sec[x.s][0]++});
+  let sc=0,tot=0;const sec={};M.items.forEach(x=>{if(x.t==="essay")return;tot++;const ok=x.t==="order"?x.pick.map(p=>x.chunks[p].x).join("")===x.ans:x.pick===x.a;x.ok=ok;if(ok)sc++;acc("m"+x.s,ok);if(!ok){if(x.gi)gErr(x.gi);if(x.hz)logErr(x.hz)}sec[x.s]=sec[x.s]||[0,0];sec[x.s][1]++;if(ok)sec[x.s][0]++});
   M.sc=sc;M.tot=tot;M.sec=sec;S.mock=S.mock||[];S.mock.push({d:Date.now(),lv:M.l,sc,tot});if(S.mock.length>60)S.mock.shift();markDay("m");save();renderMock();
   const es=M.items.find(x=>x.t==="essay");
   if(es&&es.txt.trim()&&sampler){M.essayFb="loading";renderMock();
@@ -1108,7 +1125,7 @@ function renderWrite(){
   if(!PX.ww||PX.ww.l!==PX.lv){const w=pickWriteWord();PX.ww=w?{l:PX.lv,w,mode:"quiz",res:{}}:null}
   const W2=PX.ww;
   app.innerHTML=`${backBtn}<h1>Luyện viết chữ Hán</h1><p class="muted">Nhìn nghĩa và pinyin rồi viết từng nét lên ô. Viết sai 3 lần, app sẽ gợi ý nét tiếp theo. Ưu tiên những từ bạn đang học.</p>${lvTabs()}
-  ${!bankReady||!W2?'<p class="muted">Đang tải kho từ…</p>':`<div class="card wcard"><div><b class="py2">${esc(cardOf(W2.w[0])[1])}</b><p>${esc(cardOf(W2.w[0])[2])}</p></div><button class="say" data-say="${esc(W2.w[0])}">🔊 Nghe</button></div>
+  ${!bankReady||!W2?'<p class="muted">Đang tải kho từ…</p>':`<div class="card wcard"><div><b class="py2">${esc(cardOf(W2.w[0])[1])}</b><p>${esc(cardOf(W2.w[0])[2])}</p>${hvOf(W2.w[0][0])?`<small class="hvt">Hán Việt: ${esc(hvOf(W2.w[0][0]))}</small>`:""}</div><button class="say" data-say="${esc(W2.w[0])}">🔊 Nghe</button></div>
   <div class="wgrid" id="wgrid">${[...W2.w[0]].map((c,i)=>`<div class="wbox" id="wb${i}"><span class="wres" id="wr${i}"></span></div>`).join("")}</div>
   <p class="muted" id="wmsg"></p>
   <div class="row"><button class="btn" data-wshow>Xem cách viết</button><button class="btn" data-wagain>Viết lại</button><button class="btn pri" data-wnext>Từ khác →</button></div>`}`;
@@ -1181,7 +1198,7 @@ app.addEventListener("click",async e=>{
   if(T.closest("[data-gq]")){if(!grReady)return;PX.gq={items:buildGQ(PX.lv),k:0};pxGo("gq");return}
   const gc=T.closest("[data-gcat]");if(gc){PX.cat=gc.dataset.gcat;renderGram();return}
   const gm=T.closest("[data-gmk]");if(gm){S.gram=S.gram||{};const k=gid(PX.lv,+gm.dataset.gmk);if(S.gram[k])delete S.gram[k];else S.gram[k]=1;markDay("g");save();renderGram();return}
-  const gp=T.closest("[data-gpick]");if(gp&&PX.gq){const it=PX.gq.items[PX.gq.k];if(it.pick!=null)return;it.pick=+gp.dataset.gpick;if(it.pick===it.a){S.gram=S.gram||{};S.gram[gid(PX.lv,it.i)]=1}markDay("g");save();renderGQ();return}
+  const gp=T.closest("[data-gpick]");if(gp&&PX.gq){const it=PX.gq.items[PX.gq.k];if(it.pick!=null)return;it.pick=+gp.dataset.gpick;if(it.pick===it.a){S.gram=S.gram||{};S.gram[gid(PX.lv,it.i)]=1}else gErr(gid(PX.lv,it.i));acc("gq",it.pick===it.a);markDay("g");save();renderGQ();return}
   if(T.closest("[data-gnext]")){PX.gq.k++;renderGQ();window.scrollTo(0,0);return}
   if(T.closest("[data-mstart]")||T.closest("[data-mnew]")){PX.mk=null;startMock();window.scrollTo(0,0);return}
   const M=PX.mk;
@@ -1207,7 +1224,7 @@ app.addEventListener("click",async e=>{
 });
 
 /* ---------- v13: 粵語 (tiếng Quảng Đông) ---------- */
-const YST=[["入門","Starter","Phát âm, chào hỏi, số đếm, gia đình"],["基礎","Cơ bản","Ăn uống, mua sắm, hỏi đường, điện thoại"],["生活","Đời sống HK","Tàu xe, chợ, khám bệnh, thuê nhà, dimsum"],["進階","Trung cấp","Công sở, ý kiến, cảm xúc, khiếu nại, tin tức"],["地道","Real Hong Kong","Trợ từ, tiếng lóng, trộn tiếng Anh, văn hóa"]];
+const YST=[["入門","Starter","Phát âm, chào hỏi, số đếm, gia đình"],["基礎","Cơ bản","Ăn uống, mua sắm, hỏi đường, điện thoại"],["生活","Đời sống HK","Tàu xe, chợ, khám bệnh, thuê nhà, dimsum"],["進階","Trung cấp","Công sở, ý kiến, cảm xúc, khiếu nại, tin tức"],["地道","Real Hong Kong I","Trợ từ, tiếng lóng, trộn tiếng Anh, văn hóa"],["服務","Dịch vụ & sự cố","Ngân hàng, cắt tóc, khách sạn, mất đồ, thể thao, thú cưng"],["職場","Công việc","Phỏng vấn, họp, email, khách hàng, học tập, đổi việc"],["娛樂","Giải trí & xã hội","Phim, karaoke, leo núi, sửa nhà, đám cưới, mạng xã hội"],["討論","Bàn luận","Giá nhà, môi trường, sức khỏe, công nghệ, tin tức, giáo dục"],["香港人","Real Hong Kong II","Trà quán, thành ngữ, âm lười, tiếng Anh HK, nói đùa, tổng ôn"]];
 const YTONE=[["1","55","Cao ngang","詩","si1","thơ"],["2","35","Cao lên","史","si2","lịch sử"],["3","33","Trung ngang","試","si3","thử"],["4","21","Thấp xuống","時","si4","thời gian"],["5","23","Thấp lên","市","si5","chợ, thành phố"],["6","22","Thấp ngang","事","si6","việc"]];
 const YTONE2=[["色","sik1","màu","Nhập thanh cao (tương ứng thanh 1)"],["錫","sek3","thiếc","Nhập thanh trung (tương ứng thanh 3)"],["食","sik6","ăn","Nhập thanh thấp (tương ứng thanh 6)"]];
 const YTQ=[["分","fan1"],["粉","fan2"],["訓","fan3"],["墳","fan4"],["奮","fan5"],["份","fan6"],["衣","ji1"],["椅","ji2"],["意","ji3"],["兒","ji4"],["耳","ji5"],["二","ji6"],["夫","fu1"],["苦","fu2"],["富","fu3"],["符","fu4"],["婦","fu5"],["父","fu6"],["詩","si1"],["史","si2"],["試","si3"],["時","si4"],["市","si5"],["事","si6"],["三","saam1"],["九","gau2"],["四","sei3"],["人","jan4"],["五","ng5"],["六","luk6"]];
@@ -1232,17 +1249,17 @@ function setLang(l){S.lang=l;document.documentElement.dataset.lang=l;document.qu
 $("lang").addEventListener("click",e=>{const b=e.target.closest("[data-lang]");if(b&&b.dataset.lang!==S.lang)setLang(b.dataset.lang)});
 $("ynav").addEventListener("click",e=>{const b=e.target.closest("[data-ynav]");if(b)openYue(b.dataset.ynav)});
 function openYue(sub){view.name="yue";YV={sub:sub||"home"};if(!yReady){app.innerHTML='<p class="muted" style="margin-top:30px">Đang tải bài học tiếng Quảng Đông…</p>';loadYue().then(()=>{if(view.name==="yue")renderYue()}).catch(()=>{app.innerHTML='<p class="note">Chưa tải được bài học. Kiểm tra mạng rồi thử lại.</p>'});return}renderYue();window.scrollTo(0,0)}
-function renderYue(){const s=YV.sub;if(s==="lesson")return renderYL();if(s==="review")return renderYR();if(s==="words")return renderYW();if(s==="sound")return renderYS();return renderYH()}
+function renderYue(){const s=YV.sub;if(s==="lesson")return renderYL();if(s==="review")return renderYR();if(s==="words")return renderYW();if(s==="sound")return renderYS();if(s==="talk")return renderYT();if(s==="conv")return renderYC();return renderYH()}
 const yNext=()=>YD.lessons.findIndex((x,i)=>!yS().done[i]);
 const yDue=()=>Object.keys(yS().cards).filter(k=>yS().cards[k].due<=Date.now());
 function renderYH(){
   const L=YD.lessons,nx=yNext(),done=Object.keys(yS().done).length,due=yDue().length;
   const n=nx<0?null:L[nx];
-  app.innerHTML=`<div class="hello"><div><h1>粵語 · Tiếng Quảng Đông</h1><p class="muted">Từ người mới bắt đầu tới nói chuyện như người Hồng Kông. ${done}/30 bài · ${Object.keys(yS().cards).length} từ đã học</p></div></div>
-  ${n?`<div class="bignext ybig"><div class="k">Bài tiếp theo · ${YST[Math.floor(nx/6)][1]} · Bài ${nx+1}/30</div><h3 class="zh">${esc(n.h)}</h3><p>${esc(n.t)}: ${esc(n.g)}</p><div class="chips">${n.w.slice(0,5).map(w=>`<span class="zh">${esc(w[0])}</span>`).join("")}</div><button class="btn" data-yopen="${nx}">▶ Bắt đầu học</button></div>`:`<div class="bignext ybig"><h3>Bạn đã học xong 30 bài!</h3><p>Ôn lại từ vựng và luyện hội thoại mỗi ngày nhé.</p></div>`}
-  <div class="tiles ytiles"><button class="tile t2" data-ygo="review"><span class="ic zh">溫</span><b>Ôn tập</b><small>${due?due+" từ đến hạn":"Không có từ đến hạn"}</small></button><button class="tile t3" data-ygo="sound"><span class="ic zh">音</span><b>Phát âm</b><small>Jyutping, 6 thanh, so với Phổ thông</small></button><button class="tile t4" data-ygo="words"><span class="ic zh">詞</span><b>Từ vựng</b><small>${L.reduce((a,x)=>a+x.w.length,0)} từ và cụm từ</small></button></div>
+  app.innerHTML=`<div class="hello"><div><h1>粵語 · Tiếng Quảng Đông</h1><p class="muted">Từ người mới bắt đầu tới nói chuyện như người Hồng Kông. ${done}/${L.length} bài · ${Object.keys(yS().cards).length} từ đã học</p></div></div>
+  ${n?`<div class="bignext ybig"><div class="k">Bài tiếp theo · ${YST[Math.floor(nx/6)][1]} · Bài ${nx+1}/${L.length}</div><h3 class="zh">${esc(n.h)}</h3><p>${esc(n.t)}: ${esc(n.g)}</p><div class="chips">${n.w.slice(0,5).map(w=>`<span class="zh">${esc(w[0])}</span>`).join("")}</div><button class="btn" data-yopen="${nx}">▶ Bắt đầu học</button></div>`:`<div class="bignext ybig"><h3>Bạn đã học xong ${L.length} bài!</h3><p>Ôn lại từ vựng và luyện hội thoại mỗi ngày nhé.</p></div>`}
+  <div class="tiles ytiles"><button class="tile t2" data-ygo="review"><span class="ic zh">溫</span><b>Ôn tập</b><small>${due?due+" từ đến hạn":"Không có từ đến hạn"}</small></button><button class="tile t3" data-ygo="sound"><span class="ic zh">音</span><b>Phát âm</b><small>Jyutping, 6 thanh, so với Phổ thông</small></button><button class="tile t4" data-ygo="words"><span class="ic zh">詞</span><b>Từ vựng</b><small>${L.reduce((a,x)=>a+x.w.length,0)} từ và cụm từ</small></button><button class="tile t1" data-ygo="talk"><span class="ic zh">傾</span><b>Nhập vai với Claude</b><small>${(YD.talk||[]).length} tình huống, được sửa từng câu</small></button><button class="tile t5" data-ygo="conv"><span class="ic zh">轉</span><b>Phổ thông → Quảng Đông</b><small>${(YD.conv||[]).length} câu chuyển đổi</small></button></div>
   ${yHasVoice()?"":`<p class="note">Máy này có thể chưa có giọng đọc tiếng Quảng Đông. Trên Windows, bạn vào Settings → Time & Language → Language, thêm "Chinese (Traditional, Hong Kong SAR)" kèm Speech. Trên điện thoại, cài giọng "Cantonese (Hong Kong)" trong phần chuyển văn bản thành giọng nói.</p>`}
-  <h2>Lộ trình 5 chặng</h2>
+  <h2>Lộ trình ${YST.length} chặng</h2>
   ${YST.map((st,si)=>{const ls=L.slice(si*6,si*6+6),d=ls.filter((x,i)=>yS().done[si*6+i]).length;return `<div class="ystage"><div class="yshead"><span class="ysn s${si}">${si+1}</span><div><b>${st[1]} <span class="zh">${st[0]}</span></b><small>${st[2]} · ${d}/6 bài</small></div></div>
     <ul class="plan">${ls.map((x,i)=>{const k=si*6+i,dn=yS().done[k],cur=k===nx;return `<li class="${dn?"done":""}${cur?" cur":""}" data-yopen="${k}" tabindex="0"><span class="num">${dn?"粵":k+1}</span><div><div class="t"><span class="zh">${esc(x.h)}</span> · ${esc(x.t)}</div><div class="d">${esc(x.g)}</div></div><span class="sc">${dn?`${dn.s}/${dn.n}`:cur?'<span class="gobtn">Học →</span>':""}</span></li>`}).join("")}</ul></div>`}).join("")}`;
 }
@@ -1267,7 +1284,7 @@ function renderYL(){const V=YV,x=YD.lessons[V.i],st=YST[Math.floor(V.i/6)];
     <div class="row"><button class="btn" data-ydall>🔊 Nghe cả đoạn</button><button class="btn pri" data-ynext>Tiếp: Luyện tập →</button></div>`;
   if(V.si===3){if(!V.q)V.q={items:yQuiz(x),k:0,ok:0};const Q=V.q;
     if(Q.k>=Q.items.length){const pass=Q.ok>=6;if(pass&&!V.saved){V.saved=true;const Y=yS();Y.done[V.i]={s:Q.ok,n:Q.items.length,at:Date.now()};x.w.forEach(w=>{if(!Y.cards[w[0]])Y.cards[w[0]]={ivl:0,e:2.5,b:0,due:Date.now()+864e5-36e5,l:V.i}});markDay("y");save()}
-      body=`<div class="empty"><div class="stamp">${pass?"粵":"練"}</div><h1>${Q.ok}/${Q.items.length} câu đúng</h1><p class="muted">${pass?"Xong bài! 8 từ của bài đã vào lịch ôn tập, ngày mai sẽ gặp lại.":"Cần đúng ít nhất 6/8 câu. Xem lại từ mới rồi làm lại nhé."}</p></div><div class="row">${pass?`${V.i<29?`<button class="btn pri" data-yopen="${V.i+1}">Bài tiếp theo →</button>`:""}<button class="btn" data-ygo="home">Về lộ trình</button>`:`<button class="btn pri" data-yretry>Làm lại</button><button class="btn" data-ystep="0">Xem lại từ mới</button>`}</div>`}
+      body=`<div class="empty"><div class="stamp">${pass?"粵":"練"}</div><h1>${Q.ok}/${Q.items.length} câu đúng</h1><p class="muted">${pass?"Xong bài! 8 từ của bài đã vào lịch ôn tập, ngày mai sẽ gặp lại.":"Cần đúng ít nhất 6/8 câu. Xem lại từ mới rồi làm lại nhé."}</p></div><div class="row">${pass?`${V.i<YD.lessons.length-1?`<button class="btn pri" data-yopen="${V.i+1}">Bài tiếp theo →</button>`:""}<button class="btn" data-ygo="home">Về lộ trình</button>`:`<button class="btn pri" data-yretry>Làm lại</button><button class="btn" data-ystep="0">Xem lại từ mới</button>`}</div>`}
     else{const it=Q.items[Q.k];body=`<div class="qbar"><span>Luyện tập</span><span>Câu ${Q.k+1}/${Q.items.length}</span></div><p class="q">${it.q} ${it.say?ySay(it.say):""}</p><div class="opts">${it.o.map((o,j)=>`<button class="opt${it.zh?" zh":""}${it.pick!=null?(j===it.a?" right":j===it.pick?" wrong":""):""}" data-ypick="${j}" ${it.pick!=null?"disabled":""}>${esc(o)}</button>`).join("")}</div>${it.pick!=null?'<div class="row"><button class="btn pri" data-yqn>Câu tiếp</button></div>':""}`}}
   app.innerHTML=head+body;
 }
@@ -1286,7 +1303,7 @@ function renderYR(){if(!YV.list){YV.list=shuffle(yDue()).slice(0,30);YV.k=0;YV.f
 /* từ vựng */
 function renderYW(){const q=(YV.q||"").trim().toLowerCase();
   const rows=YD.lessons.flatMap((l,i)=>l.w.map(w=>[w,i])).filter(([w])=>!q||w[0].includes(q)||w[1].includes(q)||w[2].toLowerCase().includes(q));
-  app.innerHTML=`<div class="lhead"><button class="back" data-ygo="home">← Lộ trình</button></div><h1>Từ vựng Quảng Đông</h1><p class="muted">Tất cả từ trong 30 bài. Tìm theo chữ Hán, Jyutping hoặc nghĩa tiếng Việt.</p><input id="yq" class="yq" placeholder="Tìm từ…" value="${esc(YV.q||"")}">
+  app.innerHTML=`<div class="lhead"><button class="back" data-ygo="home">← Lộ trình</button></div><h1>Từ vựng Quảng Đông</h1><p class="muted">Tất cả từ trong ${YD.lessons.length} bài. Tìm theo chữ Hán, Jyutping hoặc nghĩa tiếng Việt.</p><input id="yq" class="yq" placeholder="Tìm từ…" value="${esc(YV.q||"")}">
   <div class="bank">${rows.map(([w,i])=>{const c=yS().cards[w[0]];return `<div class="brow"><span class="bh zh">${esc(w[0])}</span><span><span class="bp">${esc(w[1])}</span><br><span class="bm">${esc(w[2])}</span></span><span class="bt">${c?`<span class="tag">${c.b>=3?"Đã thuộc":"Đang học"}</span>`:`<span class="tag n">Bài ${i+1}</span>`}${ySay(w[0])}</span></div>`}).join("")}</div>`;
   const yq=$("yq");yq.addEventListener("input",()=>{YV.q=yq.value;const p=yq.selectionStart;renderYW();const n=$("yq");n.focus();try{n.setSelectionRange(p,p)}catch(e){}})}
 /* phát âm */
@@ -1323,6 +1340,202 @@ app.addEventListener("click",e=>{if(view.name!=="yue")return;const T=e.target;
     if(T.closest("[data-ytn]")){V.tq.k++;V.tq.pick=null;renderYS();if(V.tq.k<V.tq.items.length)sayYue(V.tq.items[V.tq.k][0]);return}}
 });
 app.addEventListener("keydown",e=>{if(view.name==="yue"&&e.key==="Enter"){const o=e.target.closest("li[data-yopen]");if(o)openYL(+o.dataset.yopen);if(e.target.id==="yflash"){YV.flip=!YV.flip;renderYR()}}});
+
+/* ---------- v14: Hán Việt, câu điền, bài đọc, nghe chép, điểm yếu ---------- */
+const HVM={},CHV={};let hvBuilt=false;
+function buildHV(){if(hvBuilt||!bankReady)return;hvBuilt=true;LK.forEach(l=>BANK[l].forEach(x=>{if(!x[4])return;HVM[x[0]]=x[4];const c=[...x[0]],h=x[4].split(" ");if(c.length===h.length)c.forEach((ch,i)=>{if(!CHV[ch])CHV[ch]=h[i]})}))}
+function hvOf(hz){buildHV();hz=String(hz||"");if(HVM[hz])return HVM[hz];const c=[...hz];if(!c.length)return "";const h=c.map(ch=>CHV[ch]||"");return h.every(Boolean)?h.join(" "):""}
+function acc(k,ok,n){S.acc=S.acc||{};const a=S.acc[k]||(S.acc[k]=[0,0]);a[0]+=+ok;a[1]+=n||1}
+function gErr(k){S.gerr=S.gerr||{};S.gerr[k]=(S.gerr[k]||0)+1}
+let RD=null;fetch("readings.json").then(r=>r.json()).then(d=>{RD=d;if(view.name==="more"&&PX&&(PX.sub==="read"||PX.sub==="hub"))renderMore()}).catch(()=>{});
+const splitS=p=>String(p||"").match(/[^。！？!?；]+[。！？!?；”」]*/g)||[];
+function corpusAll(){const C=[],seen=new Set();const add=(zh,vi)=>{zh=String(zh||"").trim();if(zh.length>=5&&zh.length<=60&&!seen.has(zh)){seen.add(zh);C.push([zh,vi||""])}};
+  LK.forEach(l=>{(GR[l]||[]).forEach(g=>add(g[3],g[4]));(W[l]||[]).forEach(w=>add(w[3],""));(G[l]||[]).forEach(g=>add(g[2],g[3]));const r=R[l];if(r&&r.p)splitS(r.p).forEach(s=>add(s));(LIS[l]||[]).forEach(x=>(x.lines||[]).forEach(z=>add(z[1])));((RD&&RD[l])||[]).forEach(x=>splitS(x.p).forEach(s=>add(s)))});
+  Object.values(S.vi||{}).forEach(v=>{if(v&&v.ex)add(v.ex)});return C}
+async function sayR(t,r){if(tts){try{await tts.speak(t,{language:"zh",rate:r});return}catch(e){}}try{const u=new SpeechSynthesisUtterance(t);u.lang="zh-CN";u.rate=r*.85;speechSynthesis.cancel();speechSynthesis.speak(u)}catch(e){}}
+
+/* ---- ôn từ bằng câu điền ---- */
+function buildCloze(lv,errFirst){const C=corpusAll(),out=[],seen=new Set();
+  const due=Object.keys(S.cards).filter(k=>S.cards[k].due<=Date.now()),er=errList();
+  const pri=errFirst?[...er,...due]:[...due,...er];pri.push(...shuffle(Object.keys(S.cards)));
+  const take=hz=>{if(seen.has(hz)||[...hz].length<2)return;seen.add(hz);const ss=C.filter(c=>c[0].includes(hz));if(ss.length)out.push([hz,ss[Math.floor(Math.random()*ss.length)],true])};
+  for(const hz of pri){if(out.length>=10)break;take(hz)}
+  for(const x of shuffle(BANK[lv]||[])){if(out.length>=10)break;const n=out.length;take(x[0]);if(out.length>n)out[out.length-1][2]=!!S.cards[x[0]]}
+  const pool=(BANK[lv]||[]).concat(BANK["5"]||[]);
+  return out.map(([hz,s,known])=>{const n=[...hz].length,c=cardOf(hz);const ds=[];for(const x of shuffle(pool)){if(ds.length>=3)break;if([...x[0]].length===n&&x[0]!==hz&&!s[0].includes(x[0])&&!ds.includes(x[0]))ds.push(x[0])}
+    const opts=shuffle([hz,...ds]);return {hz,q:s[0].split(hz).join("＿＿"),full:s[0],vi:s[1],opts,a:opts.indexOf(hz),py:c[1],m:c[2],hv:hvOf(hz),known}})}
+function renderCloze(){
+  if(!bankReady){app.innerHTML=`${backBtn}<p class="muted">Đang tải kho từ…</p>`;return}
+  if(!PX.cz||PX.cz.l!==PX.lv)PX.cz={l:PX.lv,items:buildCloze(PX.lv,PX.czErr),k:0,ok:0};
+  const Z=PX.cz;
+  if(!Z.items.length){app.innerHTML=`${backBtn}<h1>Ôn từ bằng câu điền</h1>${lvTabs()}<p class="note">Chưa tìm được câu ví dụ cho các từ bạn đang học. Học thêm vài bài hoặc vài từ mới rồi quay lại nhé.</p>`;return}
+  if(Z.k>=Z.items.length){const wr=Z.items.filter(x=>x.pick!==x.a);
+    app.innerHTML=`${backBtn}<div class="empty"><div class="stamp">${Z.ok>=8?"优":Z.ok>=6?"良":"练"}</div><h1>${Z.ok}/${Z.items.length} câu đúng</h1><p class="muted">Từ điền sai đã vào Sổ lỗi sai và được đưa lên đầu lịch ôn.</p></div>
+    ${wr.length?`<div class="glist">${wr.map(x=>`<div class="gi"><div><h3 class="zh">${esc(x.hz)} <small class="muted">${esc(x.py)}</small></h3><p>${esc(x.m)}${x.hv?` · <span class="hvt">${esc(x.hv)}</span>`:""}</p><p class="zh eg2">${esc(x.full)}</p></div><button class="say" data-say="${esc(x.full)}">🔊</button></div>`).join("")}</div>`:""}
+    <div class="row"><button class="btn pri" data-cznew>Làm 10 câu nữa</button><button class="btn" data-px="hub">Về Luyện thêm</button></div>`;return}
+  const it=Z.items[Z.k],ans=it.pick!=null;
+  app.innerHTML=`${backBtn}<div class="qbar"><span>Câu điền · ${LVN[PX.lv]}${it.known?"":" · từ mới"}</span><span>Câu ${Z.k+1}/${Z.items.length}</span></div><div class="pbar"><i style="width:${Z.k*100/Z.items.length}%"></i></div>
+  <p class="q"><span class="zh cz">${esc(ans?it.full:it.q)}</span> ${ans?`<button class="say" data-say="${esc(it.full)}">🔊</button>`:""}</p>${it.vi?`<p class="muted">${esc(it.vi)}</p>`:""}
+  ${ans||it.hint?`<p class="explain">Gợi ý: ${esc(it.m)}${it.hv?` · Hán Việt <b class="hvt">${esc(it.hv)}</b>`:""}</p>`:`<div class="row"><button class="btn" data-czhint>💡 Gợi ý nghĩa</button></div>`}
+  <div class="opts">${it.opts.map((o,j)=>`<button class="opt zh${ans?(j===it.a?" right":j===it.pick?" wrong":""):""}" data-czpick="${j}" ${ans?"disabled":""}>${esc(o)}</button>`).join("")}</div>
+  ${ans?`<p class="explain"><b class="zh">${esc(it.hz)}</b> ${esc(it.py)} · ${esc(it.m)}</p><div class="row"><button class="btn pri" data-cznext>Câu tiếp</button></div>`:""}`;
+}
+
+/* ---- thư viện bài đọc ---- */
+function rdWords(p,lv){const ls=lv==="5"?["5"]:lv==="6"?["5","6"]:["5","6","79"];const out=[],seen=new Set();
+  ls.slice().reverse().forEach(l=>(BANK[l]||[]).forEach(x=>{if([...x[0]].length>=2&&p.includes(x[0])&&!seen.has(x[0])){seen.add(x[0]);out.push(x)}}));
+  return out.filter(x=>!out.some(y=>y!==x&&y[0].length>x[0].length&&y[0].includes(x[0]))).sort((a,b)=>((S.cards[a[0]]||{}).b||0)-((S.cards[b[0]]||{}).b||0)).slice(0,14)}
+function renderRead(){const l=PX.lv,list=(RD&&RD[l])||[];
+  if(!RD){app.innerHTML=`${backBtn}<p class="muted">Đang tải thư viện bài đọc…</p>`;return}
+  const O=PX.ro;
+  if(!O||O.l!==l){S.rd=S.rd||{};
+    app.innerHTML=`${backBtn}<h1>Thư viện bài đọc</h1><p class="muted">10 bài đọc mỗi cấp, đề tài gần với đề thi HSK 3.0: đời sống, xã hội, khoa học. Mỗi bài có 3 câu hỏi, sau khi nộp sẽ có nghĩa tóm tắt và danh sách từ đáng học.</p>${lvTabs()}
+    <ul class="plan">${list.map((x,i)=>{const d=S.rd[l+":"+i];return `<li class="${d?"done":""}" data-rdo="${i}" tabindex="0"><span class="num">${d?"读":i+1}</span><div><div class="t zh">${esc(x.t)}</div><div class="d">${esc(x.v)} · ${x.p.length} chữ</div></div><span class="sc">${d?d+"/3":'<span class="gobtn">Đọc →</span>'}</span></li>`}).join("")}</ul>`;return}
+  const x=list[O.i];if(!x){PX.ro=null;return renderRead()}
+  const done=O.done,ok=done?x.q.filter((q,j)=>O.pick[j]===q[2]).length:0;
+  app.innerHTML=`<div class="lhead"><button class="back" data-rdback>← Danh sách bài</button></div><p class="muted">${LVN[l]} · Bài ${O.i+1}/${list.length}</p><h1 class="zh">${esc(x.t)}</h1>
+  <div class="card"><div class="passage zh rdp">${splitS(x.p).map(s=>`<span data-say="${esc(s)}">${esc(s)}</span>`).join("")}</div><div class="row"><button class="say" data-say="${esc(x.p)}">🔊 Nghe cả bài</button><span class="muted" style="font-size:13px">Chạm vào một câu để nghe riêng câu đó.</span></div></div>
+  <h2>Câu hỏi</h2>${x.q.map((q,j)=>`<div class="card"><p class="q zh" style="font-size:19px">${j+1}. ${esc(q[0])}</p><div class="opts">${q[1].map((o,k)=>`<button class="opt zh${done?(k===q[2]?" right":k===O.pick[j]?" wrong":""):O.pick[j]===k?" picked":""}" data-rdq="${j}:${k}" ${done?"disabled":""}>${esc(o)}</button>`).join("")}</div></div>`).join("")}
+  ${done?`<div class="card"><h3>${ok}/3 câu đúng</h3><p><b>Ý chính:</b> ${esc(x.v)}</p></div>
+  <h2>Từ đáng học trong bài</h2><div class="plan bank">${rdWords(x.p,l).map(w=>{const c=S.cards[w[0]];return `<div class="brow"><span class="zh bh">${esc(w[0])}</span><span><span class="bp">${esc(w[1])}</span> <span class="hvt">${esc(w[4]||"")}</span><br><span class="bm">${esc(w[3]||w[2])}</span></span><span class="bt">${c?`<span class="tag">${c.b>=3?"Thuộc":"Đang học"}</span>`:`<button class="say" data-rdadd="${esc(w[0])}">＋ Ôn</button>`}<button class="say" data-say="${esc(w[0])}">🔊</button></span></div>`}).join("")}</div>
+  <div class="row">${O.i<list.length-1?`<button class="btn pri" data-rdo="${O.i+1}">Bài tiếp →</button>`:""}<button class="btn" data-rdback>Danh sách bài</button></div>`:`<div class="row"><button class="btn pri" data-rdsub>Nộp bài</button></div>`}`;
+}
+
+/* ---- nghe chép chính tả ---- */
+function dictPool(l){const out=[];(GR[l]||[]).forEach(g=>{if(g[3]&&g[3].length<=32)out.push([g[3],g[4]||""])});((RD&&RD[l])||[]).forEach(x=>splitS(x.p).forEach(s=>{if(s.length>=6&&s.length<=32)out.push([s,""])}));(G[l]||[]).forEach(g=>out.push([g[2],g[3]]));return shuffle(out)}
+function renderDict(){const l=PX.lv;
+  if(!PX.dt||PX.dt.l!==l){const p=dictPool(l);PX.dt={l,list:p.slice(0,10),k:0,txt:"",res:null,sum:0}}
+  const D=PX.dt;
+  if(!D.list.length){app.innerHTML=`${backBtn}<h1>Nghe chép chính tả</h1>${lvTabs()}<p class="muted">Đang tải câu luyện…</p>`;return}
+  if(D.k>=D.list.length){const pct=Math.round(D.sum*100/D.list.length);
+    app.innerHTML=`${backBtn}<div class="empty"><div class="stamp">${pct>=85?"优":pct>=65?"良":"练"}</div><h1>Chép đúng ${pct}% số chữ</h1><p class="muted">Luyện nghe chép mỗi ngày 10 câu giúp bạn nghe ra từng chữ, không chỉ đoán ý.</p></div><div class="row"><button class="btn pri" data-dtnew>Làm 10 câu nữa</button><button class="btn" data-px="hub">Về Luyện thêm</button></div>`;return}
+  const it=D.list[D.k];let res="";
+  if(D.res){const t=[...norm(it[0])],m=lcsMarks(t,[...norm(D.txt)]);let k=0;
+    res=`<div class="card"><p class="muted">Câu gốc (chữ đỏ là chữ bạn chép thiếu hoặc sai):</p><p class="zh dtres">${[...it[0]].map(ch=>/[㐀-鿿]/.test(ch)?(m.hit[k++]?esc(ch):`<mark>${esc(ch)}</mark>`):esc(ch)).join("")}</p>${it[1]?`<p class="muted">${esc(it[1])}</p>`:""}<p><b>${Math.round(m.score*100)}%</b> số chữ đúng</p><div class="row"><button class="btn pri" data-dtnext>Câu tiếp</button></div></div>`}
+  app.innerHTML=`${backBtn}<h1>Nghe chép chính tả 听写</h1><p class="muted">Nghe câu rồi gõ lại bằng chữ Hán (bộ gõ pinyin). Dấu câu không tính. Nghe tối đa bao nhiêu lần cũng được, nhưng hãy thử chép sau 2 lần nghe.</p>${lvTabs()}
+  <div class="qbar"><span>${LVN[l]}</span><span>Câu ${D.k+1}/${D.list.length}</span></div><div class="pbar"><i style="width:${D.k*100/D.list.length}%"></i></div>
+  <div class="row"><button class="btn" data-dtplay="1">🔊 Nghe</button><button class="btn" data-dtplay=".6">🐢 Nghe chậm</button></div>
+  <textarea id="dtIn" class="zh" placeholder="Gõ câu bạn nghe được…" ${D.res?"disabled":""}>${esc(D.txt)}</textarea>
+  ${D.res?res:`<div class="row"><button class="btn pri" data-dtcheck>Kiểm tra</button><button class="btn" data-dtskip>Bỏ qua, xem đáp án</button></div>`}`;
+  const ta=$("dtIn");if(ta)ta.addEventListener("input",()=>{D.txt=ta.value.slice(0,200)});
+}
+
+/* ---- phân tích điểm yếu ---- */
+function renderWeak(){const A=S.acc||{},l=PX.lv;
+  const sk=[["Nghe",["mNghe","dt"],"dict","Nghe chép chính tả"],["Đọc hiểu",["mĐọc","rd"],"read","Thư viện bài đọc"],["Ngữ pháp",["gq"],"gqw","Luyện điểm ngữ pháp yếu"],["Từ vựng",["cz"],"cloze","Ôn từ bằng câu điền"],["Viết",["mViết"],"write","Luyện viết chữ"]].map(s=>{let o=0,t=0;s[1].forEach(k=>{if(A[k]){o+=A[k][0];t+=A[k][1]}});return {n:s[0],o,t,p:t?o/t:null,go:s[2],gl:s[3]}});
+  const rated=sk.filter(s=>s.t>=5).sort((a,b)=>a.p-b.p);
+  const ge=Object.entries(S.gerr||{}).filter(([k])=>k.split(":")[0]===l&&GR[l][+k.split(":")[1]]).sort((a,b)=>b[1]-a[1]).slice(0,8);
+  const ew=errList().slice(0,10);
+  const days=Object.keys(S.days||{}).sort().slice(-14).map(k=>S.days[k]);const act=k=>days.reduce((a,d)=>a+(d[k]||0),0);
+  const bal=[["Ôn từ","r"],["Bài học","l"],["Nghe","h"],["Nói","s"],["Ngữ pháp","g"],["Đọc","d"],["Câu điền","c"],["Viết","w"]].map(([n,k])=>[n,act(k)]);
+  const neg=bal.filter(b=>!b[1]).map(b=>b[0]);
+  app.innerHTML=`${backBtn}<h1>Phân tích điểm yếu</h1><p class="muted">Tổng hợp từ thi thử, câu điền, bài đọc, nghe chép và sổ lỗi sai để chỉ ra phần nên luyện trước.</p>${lvTabs()}
+  ${rated.length?`<div class="card"><h3>Nên luyện trước: ${esc(rated[0].n)} (${Math.round(rated[0].p*100)}% đúng)</h3><div class="row"><button class="btn pri" data-wkgo="${rated[0].go}">▶ ${esc(rated[0].gl)}</button></div></div>`:`<p class="note">Chưa đủ dữ liệu. Làm một đề thi thử hoặc vài bài câu điền, bài đọc, nghe chép rồi quay lại đây nhé.</p>`}
+  <h2>Độ chính xác theo kỹ năng</h2><div class="lvprog wk">${sk.map(s=>`<div class="pl"><span>${s.n}</span><span class="track"><i style="width:${s.p==null?0:s.p*100}%;${s.p!=null&&s.p<.6?"background:var(--red)":""}"></i></span><span>${s.p==null?"chưa có":Math.round(s.p*100)+"% · "+s.t+" câu"}</span></div>`).join("")}</div>
+  <h2>Điểm ngữ pháp hay sai · ${LVN[l]}</h2>${ge.length?`<div class="glist">${ge.map(([k,n])=>{const g=GR[l][+k.split(":")[1]];return `<div class="gi"><div><h3 class="zh">${esc(g[1])}</h3><p>${esc(g[2])}</p><p class="zh eg2">${esc(g[3])}</p></div><span class="tag n">sai ${n} lần</span></div>`}).join("")}</div><div class="row"><button class="btn pri" data-wkgo="gqw">Luyện riêng các điểm này</button></div>`:`<p class="muted">Chưa có lỗi ngữ pháp nào được ghi lại ở cấp này.</p>`}
+  <h2>Từ hay sai nhất</h2>${ew.length?`<div class="chips2 zh">${ew.map(h=>`<span>${esc(h)} <small>${S.err[h].n}</small></span>`).join("")}</div><div class="row"><button class="btn pri" data-wkgo="czerr">Ôn bằng câu điền</button><button class="btn" data-wkgo="errrev">Ôn bằng thẻ (Sổ lỗi sai)</button></div>`:`<p class="muted">Sổ lỗi sai đang trống.</p>`}
+  <h2>Cân bằng kỹ năng 14 ngày qua</h2><div class="secs">${bal.map(b=>`<div><b>${b[0]}</b><small>${b[1]} lượt</small></div>`).join("")}</div>
+  ${neg.length&&days.length?`<p class="note">14 ngày qua bạn chưa luyện: ${neg.join(", ")}. Đề HSK 3.0 chấm đủ nghe, nói, đọc, viết, nên hãy xen vào lịch tuần.</p>`:""}`;
+}
+
+app.addEventListener("click",async e=>{if(view.name!=="more"||!PX)return;const T=e.target;
+  if(PX.sub==="cloze"){const Z=PX.cz;
+    if(T.closest("[data-cznew]")){PX.cz=null;PX.czErr=false;renderCloze();window.scrollTo(0,0);return}
+    if(!Z)return;const it=Z.items[Z.k];
+    if(T.closest("[data-czhint]")){it.hint=true;renderCloze();return}
+    const p=T.closest("[data-czpick]");if(p&&it&&it.pick==null){it.pick=+p.dataset.czpick;const ok=it.pick===it.a;if(ok)Z.ok++;else{logErr(it.hz);if(S.cards[it.hz])S.cards[it.hz].due=Date.now()}acc("cz",ok);markDay("c");save();renderCloze();if(ok)say(it.full);return}
+    if(T.closest("[data-cznext]")){Z.k++;renderCloze();return}}
+  if(PX.sub==="read"){
+    const o=T.closest("[data-rdo]");if(o){PX.ro={l:PX.lv,i:+o.dataset.rdo,pick:[],done:false};renderRead();window.scrollTo(0,0);return}
+    if(T.closest("[data-rdback]")){PX.ro=null;renderRead();window.scrollTo(0,0);return}
+    const q=T.closest("[data-rdq]");if(q&&PX.ro&&!PX.ro.done){const [j,k]=q.dataset.rdq.split(":").map(Number);PX.ro.pick[j]=k;renderRead();return}
+    if(T.closest("[data-rdsub]")&&PX.ro){const x=RD[PX.lv][PX.ro.i];if(PX.ro.pick.filter(v=>v!=null).length<x.q.length){const b=T.closest("[data-rdsub]");b.textContent="Hãy trả lời đủ 3 câu";return}
+      PX.ro.done=true;const ok=x.q.filter((q2,j)=>PX.ro.pick[j]===q2[2]).length;S.rd=S.rd||{};const key=PX.lv+":"+PX.ro.i;S.rd[key]=Math.max(S.rd[key]||0,ok);acc("rd",ok,3);markDay("d");save();renderRead();return}
+    const ad=T.closest("[data-rdadd]");if(ad){const h=ad.dataset.rdadd;if(!S.cards[h])S.cards[h]={b:0,ivl:0,e:2.5,due:Date.now()};save();ad.outerHTML='<span class="tag n">Đã thêm</span>';return}}
+  if(PX.sub==="dict"){const D=PX.dt;
+    if(T.closest("[data-dtnew]")){PX.dt=null;renderDict();return}
+    if(!D)return;const it=D.list[D.k];
+    const pl=T.closest("[data-dtplay]");if(pl){sayR(it[0],+pl.dataset.dtplay);return}
+    if(T.closest("[data-dtcheck]")||T.closest("[data-dtskip]")){if(T.closest("[data-dtskip]"))D.txt="";const t=[...norm(it[0])],m=lcsMarks(t,[...norm(D.txt)]);D.res=true;D.sum+=m.score;acc("dt",Math.round(m.score*t.length),t.length);markDay("h");save();renderDict();return}
+    if(T.closest("[data-dtnext]")){D.k++;D.txt="";D.res=null;renderDict();if(D.k<D.list.length)setTimeout(()=>sayR(D.list[D.k][0],1),250);return}}
+  if(PX.sub==="weak"){const g=T.closest("[data-wkgo]");if(!g)return;const k=g.dataset.wkgo;
+    if(k==="gqw"){if(!grReady)return;const l=PX.lv;const idx=Object.entries(S.gerr||{}).filter(([x])=>x.split(":")[0]===l).sort((a,b)=>b[1]-a[1]).slice(0,10).map(([x])=>+x.split(":")[1]).filter(i=>GR[l][i]);PX.gq={items:buildGQ(l,idx.length?idx:null),k:0};pxGo("gq");return}
+    if(k==="czerr"){PX.cz=null;PX.czErr=true;pxGo("cloze");return}
+    if(k==="errrev"){RV={cards:errList().slice(0,20).map(cardOf),ci:0,flip:false,ok:0,mode:"err"};view.name="review";renderReview();window.scrollTo(0,0);return}
+    pxGo(k);return}
+});
+app.addEventListener("keydown",e=>{if(view.name==="more"&&PX&&PX.sub==="read"&&e.key==="Enter"){const o=e.target.closest("li[data-rdo]");if(o){PX.ro={l:PX.lv,i:+o.dataset.rdo,pick:[],done:false};renderRead()}}});
+
+/* ---------- v14 粵語: nhập vai với Claude, chuyển câu ---------- */
+function renderYT(){const T=YD.talk||[];
+  if(YV.sc==null){app.innerHTML=`<div class="lhead"><button class="back" data-ygo="home">← Lộ trình</button></div><h1>Nhập vai với Claude</h1><p class="muted">Claude đóng vai người Hồng Kông, nói chuyện với bạn bằng tiếng Quảng Đông và sửa từng câu bạn nói. Gõ chữ Hán phồn thể hoặc giản thể đều được. Bí quá thì gõ tiếng Việt, Claude sẽ chỉ cách nói.</p>
+    ${sampler?"":`<p class="note">Phần nhập vai cần Claude, nên chỉ chạy khi mở app trên claude.ai. Ở bản này bạn vẫn xem được tình huống và câu mở đầu.</p>`}
+    <ul class="plan">${T.map((s,i)=>`<li data-ytsc="${i}" tabindex="0"><span class="num">${i+1}</span><div><div class="t"><span class="zh">${esc(s[0])}</span> · ${esc(s[1])}</div><div class="d">Claude: ${esc(s[2])}. Mục tiêu: ${esc(s[3])}</div></div><span class="sc"><span class="gobtn">Bắt đầu →</span></span></li>`).join("")}</ul>`;return}
+  const s=T[YV.sc],M=YV.msgs;
+  app.innerHTML=`<div class="lhead"><button class="back" data-ytback>← Tình huống</button></div><h1 class="zh">${esc(s[0])}</h1><p class="muted">${esc(s[1])} · Claude đóng vai ${esc(s[2])}<br><b>Mục tiêu:</b> ${esc(s[3])}</p>
+  <div class="chat">${M.map(m=>m.r==="b"?`<div class="cb"><p class="zh yh2">${esc(m.zh)} ${ySay(m.zh)}</p>${YV.showJ!==false&&m.jp?`<p class="yj">${esc(m.jp)}</p>`:""}${YV.showV!==false&&m.vi?`<p class="muted">${esc(m.vi)}</p>`:""}</div>`:`<div class="cu"><p class="zh">${esc(m.zh)}</p>${m.fix?`<p class="fix">✎ <span class="zh">${esc(m.fix)}</span> ${ySay(m.fix)}${m.fixjp?`<br><span class="yj">${esc(m.fixjp)}</span>`:""}</p>`:""}${m.note?`<p class="muted" style="font-size:14px">${esc(m.note)}</p>`:""}</div>`).join("")}${YV.busy?'<div class="cb"><p class="muted">Claude đang trả lời…</p></div>':""}</div>
+  ${YV.done?`<p class="note">🎉 Bạn đã hoàn thành mục tiêu của tình huống này. Có thể nói tiếp hoặc bấm “Nhận xét tổng kết”.</p>`:""}
+  ${YV.hint?`<p class="explain">💡 ${esc(YV.hint)}</p>`:""}
+  ${YV.sum?`<div class="card" style="white-space:pre-wrap">${esc(YV.sum)}</div>`:""}
+  <div class="lvtabs"><button data-yttog="J" aria-pressed="${YV.showJ!==false}">Jyutping</button><button data-yttog="V" aria-pressed="${YV.showV!==false}">Nghĩa tiếng Việt</button></div>
+  ${sampler?`<textarea id="ytIn" class="zh" placeholder="Gõ câu trả lời bằng tiếng Quảng…" ${YV.busy?"disabled":""}>${esc(YV.txt||"")}</textarea>
+  <div class="row"><button class="btn pri" data-ytsend ${YV.busy?"disabled":""}>Gửi</button>${YV.lastHint?`<button class="btn" data-ythint>💡 Gợi ý câu tiếp</button>`:""}<button class="btn" data-ytsum ${M.length<3||YV.busy?"disabled":""}>Nhận xét tổng kết</button></div>`:`<p class="note">Mở app trên claude.ai để nói chuyện với Claude trong tình huống này.</p>`}`;
+  const ta=$("ytIn");if(ta){ta.addEventListener("input",()=>{YV.txt=ta.value.slice(0,300)});ta.addEventListener("keydown",e=>{if(e.key==="Enter"&&!e.shiftKey&&!e.isComposing){e.preventDefault();ytSend()}})}
+}
+async function ytSend(){const t=(YV.txt||"").trim();if(!t||YV.busy||!sampler)return;const s=YD.talk[YV.sc];
+  const me={r:"u",zh:t};YV.msgs.push(me);YV.txt="";YV.busy=true;YV.hint="";renderYT();
+  const hist=YV.msgs.slice(-14,-1).map(m=>(m.r==="b"?"Bạn (vai): ":"Người học: ")+m.zh).join("\n");
+  try{const r=await sampler.json(`Bạn đóng vai ${s[2]} ở Hồng Kông, nói tiếng Quảng Đông khẩu ngữ tự nhiên của người Hồng Kông (chữ phồn thể, dùng 係/唔/咗/嘅/喺/啦/呀…). Người học là người Việt, trình độ sơ - trung cấp tiếng Quảng Đông. Tình huống: ${s[0]} (${s[1]}). Mục tiêu của người học: ${s[3]}\nHội thoại đến giờ:\n${hist}\nCâu mới của người học: ${t}\n\nTrả về JSON: {"reply":"lời tiếp theo của bạn trong vai, 1-2 câu ngắn, dễ hiểu, bằng tiếng Quảng","jp":"Jyutping của reply","vi":"nghĩa tiếng Việt của reply","fix":"nếu câu của người học sai, chưa tự nhiên, dùng từ Phổ thông hoặc viết bằng tiếng Việt thì viết lại thành câu tiếng Quảng tự nhiên; nếu đã đúng và tự nhiên thì để chuỗi rỗng","fixjp":"Jyutping của fix (rỗng nếu fix rỗng)","note":"một câu tiếng Việt ngắn: giải thích lỗi, hoặc khen nếu đúng","hint":"một câu người học có thể nói tiếp, dạng: chữ Hán (Jyutping) - nghĩa Việt","done":true hoặc false (mục tiêu đã hoàn thành chưa)}. Chỉ trả JSON.`,{modelTier:"default"});
+    if(r&&typeof r==="object"){me.fix=String(r.fix||"").trim();me.fixjp=String(r.fixjp||"");me.note=String(r.note||"");if(me.fix&&norm(me.fix)===norm(t))me.fix="";YV.msgs.push({r:"b",zh:String(r.reply||"…"),jp:String(r.jp||""),vi:String(r.vi||"")});YV.lastHint=String(r.hint||"");if(r.done===true)YV.done=true;const Y=yS();Y.talk=(Y.talk||0)+1;markDay("y");save()}
+  }catch(e){me.note="Chưa kết nối được Claude, thử gửi lại nhé."}
+  YV.busy=false;if(view.name==="yue"&&YV.sub==="talk"){renderYT();const last=YV.msgs[YV.msgs.length-1];if(last.r==="b")sayYue(last.zh)}}
+async function ytSum(){if(!sampler||YV.busy)return;const s=YD.talk[YV.sc];YV.busy=true;YV.sum="";renderYT();
+  const hist=YV.msgs.map(m=>(m.r==="b"?"Người HK: ":"Người học: ")+m.zh).join("\n");
+  try{const r=await sampler(`Đây là đoạn hội thoại luyện tiếng Quảng Đông của một người Việt trong tình huống "${s[1]}":\n${hist}\n\nViết nhận xét tổng kết bằng tiếng Việt, không dùng markdown, ngắn gọn: 1) Điểm ước lượng /10 về độ tự nhiên và đúng; 2) Tối đa 3 lỗi chính, mỗi lỗi viết lại câu đúng bằng chữ Hán kèm Jyutping; 3) 5 từ hoặc cụm từ tiếng Quảng hữu ích cho tình huống này, kèm Jyutping và nghĩa.`,{modelTier:"default",onText:({text})=>{YV.sum=text}});YV.sum=r.text}catch(e){YV.sum="Chưa tạo được nhận xét, thử lại sau."}
+  YV.busy=false;if(view.name==="yue"&&YV.sub==="talk")renderYT()}
+function ycDistract(c){const ans=c[1],out=new Set();
+  YCMP.forEach(p=>{p[1].split(" / ").forEach(y=>{if(ans.includes(y)){const m=p[0].split("/")[0];out.add(ans.replace(y,m))}})});
+  out.add(c[0]);out.delete(ans);let a=shuffle([...out]).slice(0,3);
+  if(a.length<3)a=a.concat(shuffle(YD.conv.filter(x=>x!==c).map(x=>x[1])).slice(0,3-a.length));return a}
+function renderYC(){const C=YD.conv||[];
+  if(!YV.cv)YV.cv={list:shuffle(C.map((x,i)=>i)).slice(0,10),k:0,ok:0,mode:YV.cmode||"mc"};
+  const V=YV.cv;
+  if(V.k>=V.list.length){app.innerHTML=`<div class="lhead"><button class="back" data-ygo="home">← Lộ trình</button></div><div class="empty"><div class="stamp">粵</div><h1>${V.ok}/${V.list.length} câu đúng</h1><p class="muted">Đổi từ Phổ thông sang Quảng Đông là cách nhanh nhất để người học tiếng Trung nói được tiếng Quảng.</p></div><div class="row"><button class="btn pri" data-ycnew>Làm 10 câu nữa</button><button class="btn" data-ygo="home">Về lộ trình</button></div>`;return}
+  const c=C[V.list[V.k]];if(!V.it||V.it.c!==c){const o=shuffle([c[1],...ycDistract(c)]);V.it={c,o,a:o.indexOf(c[1]),pick:null,txt:"",res:null,hint:false}}
+  const I=V.it,done=I.pick!=null||I.res;
+  const keys=YCMP.filter(p=>p[0].split("/").some(m=>c[0].includes(m)));
+  app.innerHTML=`<div class="lhead"><button class="back" data-ygo="home">← Lộ trình</button><span class="pbar"><i style="width:${V.k*100/V.list.length}%"></i></span></div><h1>Phổ thông → Quảng Đông</h1>
+  <div class="lvtabs"><button data-ycmode="mc" aria-pressed="${V.mode==="mc"}">Chọn đáp án</button><button data-ycmode="type" aria-pressed="${V.mode==="type"}">Tự gõ câu</button></div>
+  <div class="qbar"><span>Nói câu này bằng tiếng Quảng</span><span>Câu ${V.k+1}/${V.list.length}</span></div>
+  <div class="card"><p class="zh yh2">${esc(c[0])} <button class="say" data-say="${esc(c[0])}">🔊</button></p><p class="muted">${esc(c[3])}</p></div>
+  ${I.hint||done?(keys.length?`<div class="ycmp">${keys.map(p=>`<div><span class="zh m">${p[0]}</span><i>→</i><span class="zh y">${p[1]}</span><small>${p[2]}</small></div>`).join("")}</div>`:""):`<div class="row"><button class="btn" data-ychint>💡 Gợi ý từ cần đổi</button></div>`}
+  ${V.mode==="mc"?`<div class="opts">${I.o.map((o,j)=>`<button class="opt zh${I.pick!=null?(j===I.a?" right":j===I.pick?" wrong":""):""}" data-ycpick="${j}" ${I.pick!=null?"disabled":""}>${esc(o)}</button>`).join("")}</div>`:
+  `<textarea id="ycIn" class="zh" placeholder="Gõ câu tiếng Quảng (chữ Hán)…" ${I.res?"disabled":""}>${esc(I.txt)}</textarea>${I.res?"":`<div class="row"><button class="btn pri" data-yccheck>Kiểm tra</button></div>`}`}
+  ${done?`<div class="card">${I.res?`<p><b>${I.res.ok?"Đạt":"Chưa đúng"}</b>${I.res.note?" · "+esc(I.res.note):""}</p>`:""}<p class="zh yh2">${esc(c[1])} ${ySay(c[1])}</p><p class="yj">${esc(c[2])}</p></div><div class="row"><button class="btn pri" data-ycnext>Câu tiếp</button></div>`:""}`;
+  const ta=$("ycIn");if(ta)ta.addEventListener("input",()=>{I.txt=ta.value.slice(0,120)});
+}
+async function ycCheck(){const V=YV.cv,I=V.it,c=I.c;const t=I.txt.trim();if(!t)return;
+  const a=[...norm(c[1])],m=lcsMarks(a,[...norm(t)]);const sc=m.score*Math.min(1,a.length/Math.max(1,[...norm(t)].length));
+  I.res={ok:sc>=.8,note:`Giống đáp án mẫu ${Math.round(sc*100)}%`};
+  if(sampler&&!I.res.ok){I.res.note="Claude đang kiểm tra…";renderYC();
+    try{const r=await sampler.json(`Người học đổi câu tiếng Phổ thông "${c[0]}" sang tiếng Quảng Đông (Hồng Kông). Đáp án mẫu: "${c[1]}". Câu của người học: "${t}". Câu đó có đúng và tự nhiên trong tiếng Quảng không (chấp nhận cách nói khác đáp án mẫu, chấp nhận chữ giản thể)? Trả về JSON {"ok":true/false,"note":"một câu tiếng Việt ngắn giải thích"}. Chỉ trả JSON.`,{modelTier:"default"});if(r&&typeof r==="object")I.res={ok:r.ok===true,note:String(r.note||"")}}catch(e){I.res.note=`Giống đáp án mẫu ${Math.round(sc*100)}%`}}
+  if(I.res.ok)V.ok++;markDay("y");save();if(view.name==="yue"&&YV.sub==="conv")renderYC()}
+app.addEventListener("click",e=>{if(view.name!=="yue")return;const T=e.target;
+  if(YV.sub==="talk"){const sc=T.closest("[data-ytsc]");if(sc){const i=+sc.dataset.ytsc,s=YD.talk[i];YV.sc=i;YV.msgs=[{r:"b",zh:s[4],jp:s[5],vi:s[6]}];YV.done=false;YV.hint="";YV.lastHint="";YV.sum="";renderYT();sayYue(s[4]);return}
+    if(T.closest("[data-ytback]")){YV.sc=null;renderYT();return}
+    if(T.closest("[data-ytsend]")){ytSend();return}
+    if(T.closest("[data-ythint]")){YV.hint=YV.lastHint;renderYT();return}
+    if(T.closest("[data-ytsum]")){ytSum();return}
+    const tg=T.closest("[data-yttog]");if(tg){if(tg.dataset.yttog==="J")YV.showJ=YV.showJ===false;else YV.showV=YV.showV===false;renderYT();return}}
+  if(YV.sub==="conv"){const V=YV.cv;
+    if(T.closest("[data-ycnew]")){YV.cv=null;renderYC();return}
+    const md=T.closest("[data-ycmode]");if(md){YV.cmode=md.dataset.ycmode;V.mode=YV.cmode;renderYC();return}
+    if(T.closest("[data-ychint]")){V.it.hint=true;renderYC();return}
+    const p=T.closest("[data-ycpick]");if(p&&V.it.pick==null){V.it.pick=+p.dataset.ycpick;if(V.it.pick===V.it.a)V.ok++;markDay("y");save();renderYC();sayYue(V.it.c[1]);return}
+    if(T.closest("[data-yccheck]")){ycCheck();return}
+    if(T.closest("[data-ycnext]")){V.k++;V.it=null;renderYC();window.scrollTo(0,0);return}}
+});
+app.addEventListener("keydown",e=>{if(view.name==="yue"&&YV.sub==="talk"&&YV.sc==null&&e.key==="Enter"){const o=e.target.closest("li[data-ytsc]");if(o)o.click()}});
 
 new MutationObserver(updateNav).observe(app,{childList:true});
 function render(){const lg=S.lang==="yue"?"yue":"zh";document.documentElement.dataset.lang=lg;document.querySelectorAll("#lang [data-lang]").forEach(b=>b.setAttribute("aria-pressed",b.dataset.lang===lg));if(lg==="yue"){if(view.name==="home"||view.name==="yue")openYue(view.name==="yue"?YV.sub:"home");return}if(view.name==="home"){const nx=nextLesson();if(nx&&!render.lvSet){view.lv=nx.l;render.lvSet=true}renderHome()}}
