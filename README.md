@@ -9,6 +9,7 @@ Web app tự học tiếng Trung theo đề cương HSK 3.0 (新版HSK考试大�
 - Ôn tập lặp lại ngắt quãng kiểu SM-2, chấm 3 mức Quên, Nhớ, Dễ, có thẻ hai chiều.
 - Sổ lỗi sai tự động và chức năng lọc nhanh những từ đã biết.
 - Bài học có ngữ pháp, luyện tập, luyện nghe dài và luyện nói (shadowing).
+- Nút **普通话 / 粵語** trên đầu trang: khóa tiếng Quảng Đông 30 bài (5 chặng từ Starter tới Real Hong Kong, `yue.json`), có Jyutping, 6 thanh, so sánh Phổ thông ↔ Quảng Đông, hội thoại và ôn tập.
 - Mục **Luyện**: đủ 321 điểm ngữ pháp HSK 5, 6, 7-9 (`grammar.json`), thi thử dạng HSK 3.0 có tính giờ, luyện viết chữ Hán theo thứ tự nét, luyện dịch Việt ↔ Trung, chuỗi ngày học, biểu đồ tiến độ, sao lưu và khôi phục tiến độ.
 
 Dữ liệu nét chữ trong `strokes/` lấy từ hanzi-writer-data / Make Me a Hanzi, theo giấy phép Arphic Public License (xem `strokes/LICENSE-ARPHIC.txt`).
