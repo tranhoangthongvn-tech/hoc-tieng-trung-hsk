@@ -31,3 +31,11 @@ Tiến độ được lưu trong trình duyệt (localStorage). Các tính năng
 - Thi thử có thêm đề đầy đủ khoảng 50 câu, 60 phút.
 - Nhắc học: tạo file lịch `.ics` lặp lại hằng ngày hoặc 6 ngày/tuần. Biểu đồ 12 tuần trong mục Tiến độ.
 - Cài như app (PWA) và học offline trên bản GitHub Pages (`manifest.webmanifest`, `sw.js`). Chuyển tiến độ giữa các máy bằng mã, có nút “Gộp”.
+
+## v16 (12/2026)
+
+- **Câu ví dụ cho 1.579 từ HSK 5** (`ex5.json`, câu tự soạn kèm dịch tiếng Việt): hiện trên thẻ từ, dùng cho bài câu điền, nghe chép và đề thi.
+- **Đề chuẩn HSK 5 (72 câu, 110 phút) và HSK 6 (82 câu, 125 phút)** theo số câu và thời gian của đề mẫu HSK 3.0. Phần Nghe có bài hội thoại dài, phần Viết có câu viết chữ Hán vào chỗ trống. Cách chia câu giữa các phần là ước lượng.
+- **Thi nói mô phỏng** (khoảng 20 phút): nghe và nhắc lại, đọc to đoạn văn, trả lời câu hỏi, nói theo đề. Tự chấm phát âm; trên claude.ai có Claude nhận xét.
+- **18 bài nghe dài soạn sẵn** (`lis.json`): HSK 5 có 10 bài, HSK 6 có 8 bài, HSK 7-9 có 6 bài, không cần Claude.
+- **Tự đồng bộ cho bản GitHub** qua một Gist bí mật trong tài khoản GitHub của người học (mã chỉ có quyền `gist`, lưu trên máy).
