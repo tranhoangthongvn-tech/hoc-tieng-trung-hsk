@@ -24,3 +24,10 @@ Tiến độ được lưu trong trình duyệt (localStorage). Các tính năng
 - Mỗi từ trong Kho từ có nghĩa tiếng Việt (CVDICT của Phong Phan, CC BY-SA 4.0) và âm Hán Việt (bảng phiên âm của dự án chinese-hanviet-cognates).
 - Mục Luyện thêm có: Ôn từ bằng câu điền, Thư viện 30 bài đọc theo cấp (`readings.json`), Nghe chép chính tả 听写, Phân tích điểm yếu.
 - Tiếng Quảng Đông: 60 bài trong 10 chặng (480 từ), nhập vai với Claude (8 tình huống, chỉ chạy trên claude.ai), bài chuyển câu Phổ thông sang Quảng Đông (40 câu).
+
+## Cập nhật v15
+- Luyện nói chấm thanh điệu từng chữ: so chữ máy nghe được với pinyin của câu mẫu (dữ liệu `charpy.json` từ pinyin-data, MIT, xem `LICENSE-pinyin-data.txt`).
+- Luyện viết chữ chấm điểm từng chữ, có chế độ tô theo nét mờ.
+- Thi thử có thêm đề đầy đủ khoảng 50 câu, 60 phút.
+- Nhắc học: tạo file lịch `.ics` lặp lại hằng ngày hoặc 6 ngày/tuần. Biểu đồ 12 tuần trong mục Tiến độ.
+- Cài như app (PWA) và học offline trên bản GitHub Pages (`manifest.webmanifest`, `sw.js`). Chuyển tiến độ giữa các máy bằng mã, có nút “Gộp”.
