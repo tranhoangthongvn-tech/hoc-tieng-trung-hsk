@@ -34,7 +34,7 @@ Tiến độ được lưu trong trình duyệt (localStorage). Các tính năng
 
 ## v16 (12/2026)
 
-- **Câu ví dụ cho 1.579 từ HSK 5 và 1.777 từ HSK 6** (`ex5.json`, câu tự soạn kèm dịch tiếng Việt): hiện trên thẻ từ, dùng cho bài câu điền, nghe chép và đề thi.
+- **Câu ví dụ cho 1.579 từ HSK 5, 1.777 từ HSK 6 và 5.562 từ HSK 7-9** (`ex5.json`, câu tự soạn kèm dịch tiếng Việt): hiện trên thẻ từ, dùng cho bài câu điền, nghe chép và đề thi.
 - **Đề chuẩn HSK 5 (72 câu, 110 phút) và HSK 6 (82 câu, 125 phút)** theo số câu và thời gian của đề mẫu HSK 3.0. Phần Nghe có bài hội thoại dài, phần Viết có câu viết chữ Hán vào chỗ trống. Cách chia câu giữa các phần là ước lượng.
 - **Thi nói mô phỏng** (khoảng 20 phút): nghe và nhắc lại, đọc to đoạn văn, trả lời câu hỏi, nói theo đề. Tự chấm phát âm; trên claude.ai có Claude nhận xét.
 - **18 bài nghe dài soạn sẵn** (`lis.json`): HSK 5 có 10 bài, HSK 6 có 8 bài, HSK 7-9 có 6 bài, không cần Claude.

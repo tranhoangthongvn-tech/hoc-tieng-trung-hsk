@@ -1368,7 +1368,7 @@ function gErr(k){S.gerr=S.gerr||{};S.gerr[k]=(S.gerr[k]||0)+1}
 let RD=null;fetch("readings.json").then(r=>r.json()).then(d=>{RD=d;if(view.name==="more"&&PX&&(PX.sub==="read"||PX.sub==="hub"))renderMore()}).catch(()=>{});
 const splitS=p=>String(p||"").match(/[^。！？!?；]+[。！？!?；”」]*/g)||[];
 function corpusAll(){const C=[],seen=new Set();const add=(zh,vi)=>{zh=String(zh||"").trim();if(zh.length>=5&&zh.length<=60&&!seen.has(zh)){seen.add(zh);C.push([zh,vi||""])}};
-  LK.forEach(l=>{(GR[l]||[]).forEach(g=>add(g[3],g[4]));(W[l]||[]).forEach(w=>add(w[3],""));(G[l]||[]).forEach(g=>add(g[2],g[3]));const r=R[l];if(r&&r.p)splitS(r.p).forEach(s=>add(s));(LIS[l]||[]).forEach(x=>(x.lines||[]).forEach(z=>add(z[1])));((RD&&RD[l])||[]).forEach(x=>splitS(x.p).forEach(s=>add(s)));if(l!=="79")(BANK[l]||[]).forEach(x=>{const e=EX[x[0]];if(e)add(e[0],e[1])})});
+  LK.forEach(l=>{(GR[l]||[]).forEach(g=>add(g[3],g[4]));(W[l]||[]).forEach(w=>add(w[3],""));(G[l]||[]).forEach(g=>add(g[2],g[3]));const r=R[l];if(r&&r.p)splitS(r.p).forEach(s=>add(s));(LIS[l]||[]).forEach(x=>(x.lines||[]).forEach(z=>add(z[1])));((RD&&RD[l])||[]).forEach(x=>splitS(x.p).forEach(s=>add(s)));(BANK[l]||[]).forEach(x=>{const e=EX[x[0]];if(e)add(e[0],e[1])})});
   Object.values(S.vi||{}).forEach(v=>{if(v&&v.ex)add(v.ex)});return C}
 async function sayR(t,r){if(tts){try{await tts.speak(t,{language:"zh",rate:r});return}catch(e){}}try{const u=new SpeechSynthesisUtterance(t);u.lang="zh-CN";u.rate=r*.85;speechSynthesis.cancel();speechSynthesis.speak(u)}catch(e){}}
 
@@ -1420,7 +1420,7 @@ function renderRead(){const l=PX.lv,list=(RD&&RD[l])||[];
 }
 
 /* ---- nghe chép chính tả ---- */
-function dictPool(l){const out=[];(GR[l]||[]).forEach(g=>{if(g[3]&&g[3].length<=32)out.push([g[3],g[4]||""])});((RD&&RD[l])||[]).forEach(x=>splitS(x.p).forEach(s=>{if(s.length>=6&&s.length<=32)out.push([s,""])}));(G[l]||[]).forEach(g=>out.push([g[2],g[3]]));if(l!=="79")(BANK[l]||[]).forEach(x=>{const e=EX[x[0]];if(e&&e[0].length<=26)out.push(e)});return shuffle(out)}
+function dictPool(l){const out=[];(GR[l]||[]).forEach(g=>{if(g[3]&&g[3].length<=32)out.push([g[3],g[4]||""])});((RD&&RD[l])||[]).forEach(x=>splitS(x.p).forEach(s=>{if(s.length>=6&&s.length<=32)out.push([s,""])}));(G[l]||[]).forEach(g=>out.push([g[2],g[3]]));(BANK[l]||[]).forEach(x=>{const e=EX[x[0]];if(e&&e[0].length<=26)out.push(e)});return shuffle(out)}
 function renderDict(){const l=PX.lv;
   if(!PX.dt||PX.dt.l!==l){const p=dictPool(l);PX.dt={l,list:p.slice(0,10),k:0,txt:"",res:null,sum:0}}
   const D=PX.dt;
