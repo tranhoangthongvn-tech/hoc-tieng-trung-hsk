@@ -247,6 +247,9 @@ details{border:0;background:color-mix(in srgb,var(--panel) 65%,transparent);bord
 .bt{display:flex;gap:6px;align-items:center;flex-wrap:wrap;justify-content:flex-end}
 .tag{display:inline-block;font-size:12px;padding:1px 8px;border-radius:99px;background:color-mix(in srgb,var(--c3) 15%,transparent);color:var(--c3);font-weight:700}
 .tag.n{background:color-mix(in srgb,var(--c1) 15%,transparent);color:var(--c1)}
+.tag.ok{background:color-mix(in srgb,var(--jade) 16%,transparent);color:var(--jade)}
+button.gi.syi{width:100%;text-align:left;font:inherit;color:inherit;cursor:pointer}button.gi.syi:hover{border-color:var(--c3)}
+.sypts{margin:6px 0 14px;padding-left:20px;line-height:1.6}.sypts li{margin:4px 0}.card.syq{margin:10px 0}.syex .say{justify-self:start;width:auto}.syh{margin:14px 0 -4px;font-size:13px}
 @media(max-width:560px){.nav button{padding:4px 4px;font-size:11px}.brow{grid-template-columns:3.6em minmax(0,1fr)}.bt{grid-column:2;justify-content:flex-start}}
 .road{display:flex;align-items:stretch;gap:6px}
 .road .arr{align-self:center;color:var(--mute);font-style:normal}
@@ -1019,7 +1022,7 @@ const GR={"5":[],"6":[],"79":[]};let grReady=false;
 fetch("grammar.json").then(r=>r.json()).then(d=>{GR["5"]=d["5"];GR["6"]=d["6"];GR["79"]=d["7"];grReady=true;if(PX&&view.name==="more")renderMore()}).catch(()=>{});
 const gid=(l,i)=>l+":"+i;
 let PX=null;
-function skillAcc(){const A=S.acc||{};return [["Nghe",["mNghe","dt"],"dict","Nghe chép chính tả"],["Đọc hiểu",["mĐọc","rd"],"read","Thư viện bài đọc"],["Ngữ pháp",["gq"],"gqw","Luyện điểm ngữ pháp yếu"],["Từ vựng",["cz"],"cloze","Ôn từ bằng câu điền"],["Viết",["mViết","wr"],"write","Luyện viết chữ"],["Phát âm",["sp"],"speak","Đọc theo câu mẫu"]].map(s=>{let o=0,t=0;s[1].forEach(k=>{if(A[k]){o+=A[k][0];t+=A[k][1]}});return {n:s[0],o,t,p:t?o/t:null,go:s[2],gl:s[3]}})}
+function skillAcc(){const A=S.acc||{};return [["Nghe",["mNghe","dt"],"dict","Nghe chép chính tả"],["Đọc hiểu",["mĐọc","rd"],"read","Thư viện bài đọc"],["Ngữ pháp",["gq"],"gqw","Luyện điểm ngữ pháp yếu"],["Từ vựng",["cz","sy"],"cloze","Ôn từ bằng câu điền"],["Viết",["mViết","wr"],"write","Luyện viết chữ"],["Phát âm",["sp"],"speak","Đọc theo câu mẫu"]].map(s=>{let o=0,t=0;s[1].forEach(k=>{if(A[k]){o+=A[k][0];t+=A[k][1]}});return {n:s[0],o,t,p:t?o/t:null,go:s[2],gl:s[3]}})}
 function pxPick(){const td=(S.days||{})[dkey()]||{};const K={cloze:"c",read:"d",gqw:"g",gram:"g",write:"w",trans:"t",dict:"h",speak:"s",mock:"m"};
   const lm=(S.mock||[]).slice(-1)[0];
   const weak=skillAcc().filter(s=>s.t>=5&&s.p<.75).sort((a,b)=>a.p-b.p)[0];
@@ -1034,7 +1037,7 @@ const lvTabs=()=>`<div class="lvtabs">${["5","6","79"].map(l=>`<button data-plv=
 const backBtn=`<div class="lhead"><button class="back" data-px="hub">← Luyện thêm</button></div>`;
 function renderMore(){
   const s=PX.sub;
-  if(s==="gram")return renderGram();if(s==="gq")return renderGQ();if(s==="mock")return renderMock();if(s==="write")return renderWrite();if(s==="trans")return renderTrans();if(s==="stats")return renderStats();if(s==="cloze")return renderCloze();if(s==="read")return renderRead();if(s==="dict")return renderDict();if(s==="weak")return renderWeak();
+  if(s==="gram")return renderGram();if(s==="gq")return renderGQ();if(s==="mock")return renderMock();if(s==="write")return renderWrite();if(s==="trans")return renderTrans();if(s==="stats")return renderStats();if(s==="cloze")return renderCloze();if(s==="read")return renderRead();if(s==="dict")return renderDict();if(s==="weak")return renderWeak();if(s==="syn")return renderSyn();
   const gm=["5","6","79"].map(l=>GR[l].filter((g,i)=>S.gram&&S.gram[gid(l,i)]).length),gt=["5","6","79"].map(l=>GR[l].length);
   const last=(S.mock||[]).slice(-1)[0];
   const T=[["gram","法","Ngữ pháp đầy đủ",grReady?`${gm.reduce((a,b)=>a+b,0)}/${gt.reduce((a,b)=>a+b,0)} điểm đã nắm`:"Đang tải…","t1"],
@@ -1044,9 +1047,10 @@ function renderMore(){
     ["cloze","填","Ôn từ bằng câu điền",`${(S.acc&&S.acc.cz)?S.acc.cz[1]:0} câu đã làm`,"t2"],
     ["read","读","Thư viện bài đọc",`${Object.keys(S.rd||{}).length}/30 bài đã đọc`,"t3"],
     ["dict","听","Nghe chép chính tả","10 câu mỗi lượt","t4"],
+    ["syn","辨","Phân biệt từ gần nghĩa",SYN?`${Object.keys(S.syn||{}).length}/${SYN.length} cặp đã luyện`:"30 cặp từ HSK 5","t3"],
     ["weak","弱","Phân tích điểm yếu","Biết nên luyện gì trước","t1"],
     ["stats","绩","Tiến độ, nhắc học, cài app",`Chuỗi ${streak()} ngày`,"t5"]];
-  app.innerHTML=`<div class="hello"><div><h1>Luyện thêm</h1><p class="muted">Ngữ pháp, thi thử, viết chữ, dịch, câu điền, bài đọc, nghe chép và phân tích điểm yếu.</p></div><div class="streak"><b>${streak()}</b><small>ngày liên tiếp</small></div></div>
+  app.innerHTML=`<div class="hello"><div><h1>Luyện thêm</h1><p class="muted">Ngữ pháp, thi thử, viết chữ, dịch, câu điền, bài đọc, nghe chép, phân biệt từ gần nghĩa và phân tích điểm yếu.</p></div><div class="streak"><b>${streak()}</b><small>ngày liên tiếp</small></div></div>
   <div class="tiles px">${T.map(t=>`<button class="tile ${t[4]}" data-px="${t[0]}"><span class="ic zh">${t[1]}</span><b>${t[2]}</b><small>${t[3]}</small></button>`).join("")}</div>`;
 }
 
@@ -1493,6 +1497,48 @@ app.addEventListener("click",async e=>{if(view.name!=="more"||!PX)return;const T
     if(k==="czerr"){PX.cz=null;PX.czErr=true;pxGo("cloze");return}
     if(k==="speak"){openSpeak();return}if(k==="errrev"){RV={cards:errList().slice(0,20).map(cardOf),ci:0,flip:false,ok:0,mode:"err"};view.name="review";renderReview();window.scrollTo(0,0);return}
     pxGo(k);return}
+});
+
+/* ---------- v18 辨: phân biệt từ gần nghĩa (HSK 5) ---------- */
+let SYN=null;fetch("syn.json").then(r=>r.json()).then(d=>{SYN=d;if(view.name==="more"&&PX&&(PX.sub==="syn"||PX.sub==="hub"))renderMore()}).catch(()=>{});
+const SYB="both";
+function synOpts(x){return [x.w[0],x.w[1],SYB]}
+function synQ(x,q){return {id:x.id,w:x.w,s:q.s,a:q.a,y:q.y,pick:null}}
+function synMix(){const sc=S.syn||{};const P=SYN.slice().sort((a,b)=>((sc[a.id]==null?-1:sc[a.id])-(sc[b.id]==null?-1:sc[b.id]))||Math.random()-.5).slice(0,10);
+  return P.map(x=>synQ(x,x.q[Math.floor(Math.random()*x.q.length)])).sort(()=>Math.random()-.5)}
+function synLab(o){return o===SYB?"Cả hai đều được":o}
+function synQHTML(it,i){const ans=it.pick!=null;const full=it.s.replace("＿＿",it.a===SYB?it.w[0]:it.a);
+  return `<div class="card syq"><p class="q"><span class="zh cz">${esc(ans?full:it.s)}</span> ${ans?`<button class="say" data-say="${esc(full)}">🔊</button>`:""}</p>
+  <div class="opts">${[it.w[0],it.w[1],SYB].map(o=>`<button class="opt${o===SYB?"":" zh"}${ans?(o===it.a?" right":o===it.pick?" wrong":""):""}" data-sypick="${i}:${o}" ${ans?"disabled":""}>${esc(synLab(o))}</button>`).join("")}</div>
+  ${ans?`<p class="explain">${it.pick===it.a?"✓ Đúng. ":"✗ Đáp án: "+esc(synLab(it.a))+". "}${esc(it.y)}</p>`:""}</div>`}
+function renderSyn(){
+  if(!SYN){app.innerHTML=`${backBtn}<p class="muted">Đang tải bài phân biệt từ…</p>`;return}
+  const Y=PX.sy||(PX.sy={m:"list"});const sc=S.syn||{};
+  if(Y.m==="list"){
+    app.innerHTML=`${backBtn}<h1>Phân biệt từ gần nghĩa</h1><p class="muted">30 cặp từ hay nhầm ở trình độ HSK 5. Mỗi cặp có giải thích, câu mẫu và 4 câu luyện chọn từ. Đề HSK 3.0 phần điền từ thường hỏi đúng những cặp này.</p>
+    <div class="row"><button class="btn pri" data-symix>▶ Luyện trộn 10 câu</button></div>
+    <div class="glist">${SYN.map(x=>{const v=sc[x.id];return `<button class="gi syi" data-syo="${x.id}"><div><h3 class="zh">${esc(x.w[0])} · ${esc(x.w[1])}</h3><p>${esc(x.g.split(". ")[0])}.</p></div>${v==null?`<span class="tag">chưa luyện</span>`:`<span class="tag ${v>=.75?"ok":"n"}">${Math.round(v*100)}%</span>`}</button>`}).join("")}</div>`;return}
+  if(Y.m==="pair"){const x=SYN.find(p=>p.id===Y.id);const done=Y.items.every(it=>it.pick!=null);const ok=Y.items.filter(it=>it.pick===it.a).length;
+    app.innerHTML=`<div class="lhead"><button class="back" data-syback>← Danh sách cặp từ</button></div><h1 class="zh">${esc(x.w[0])} · ${esc(x.w[1])}</h1>
+    <p class="lead">${esc(x.g)}</p><ul class="sypts">${x.p.map(t=>`<li>${esc(t)}</li>`).join("")}</ul>
+    <h2>Câu mẫu</h2><div class="glist syex">${x.ex.map(e=>`<div class="gi"><div><p class="zh eg2">${esc(e[0])}</p><p class="muted">${esc(e[1])}</p></div><button class="say" data-say="${esc(e[0])}">🔊</button></div>`).join("")}</div>
+    <h2>Luyện tập</h2><p class="muted">Chọn từ đúng cho chỗ trống. Nếu cả hai đều dùng được, chọn “Cả hai đều được”.</p>${Y.items.map(synQHTML).join("")}
+    ${done?`<div class="row"><b>${ok}/${Y.items.length} câu đúng</b><button class="btn pri" data-synext>Cặp tiếp theo</button><button class="btn" data-syback>Danh sách</button></div>`:""}`;return}
+  if(Y.m==="mix"){const done=Y.items.every(it=>it.pick!=null);const ok=Y.items.filter(it=>it.pick===it.a).length;
+    app.innerHTML=`<div class="lhead"><button class="back" data-syback>← Danh sách cặp từ</button></div><h1>Luyện trộn</h1><p class="muted">10 câu lấy từ các cặp bạn chưa luyện hoặc làm còn yếu.</p>
+    ${Y.items.map((it,i)=>`<p class="muted syh zh">${esc(it.w[0])} · ${esc(it.w[1])}</p>`+synQHTML(it,i)).join("")}
+    ${done?`<div class="row"><b>${ok}/${Y.items.length} câu đúng</b><button class="btn pri" data-symix>Làm 10 câu nữa</button><button class="btn" data-syback>Danh sách</button></div>`:""}`;}
+}
+function synOpen(id){const x=SYN.find(p=>p.id===id);PX.sy={m:"pair",id,items:x.q.map(q=>synQ(x,q))};renderSyn();window.scrollTo(0,0)}
+app.addEventListener("click",e=>{if(view.name!=="more"||!PX||PX.sub!=="syn"||!SYN)return;const T=e.target,Y=PX.sy;
+  const o=T.closest("[data-syo]");if(o){synOpen(o.dataset.syo);return}
+  if(T.closest("[data-symix]")){PX.sy={m:"mix",items:synMix()};renderSyn();window.scrollTo(0,0);return}
+  if(T.closest("[data-syback]")){PX.sy={m:"list"};renderSyn();window.scrollTo(0,0);return}
+  if(T.closest("[data-synext]")&&Y){const i=SYN.findIndex(p=>p.id===Y.id);synOpen(SYN[(i+1)%SYN.length].id);return}
+  const p=T.closest("[data-sypick]");if(p&&Y&&Y.items){const k=p.dataset.sypick.indexOf(":");const i=+p.dataset.sypick.slice(0,k),v=p.dataset.sypick.slice(k+1);const it=Y.items[i];if(!it||it.pick!=null)return;
+    it.pick=v;const ok=v===it.a;acc("sy",ok);markDay("c");
+    const same=Y.items.filter(z=>z.id===it.id);if(same.every(z=>z.pick!=null)){S.syn=S.syn||{};const r=same.filter(z=>z.pick===z.a).length/same.length;S.syn[it.id]=Y.m==="pair"?r:Math.round(((S.syn[it.id]==null?r:S.syn[it.id])*.5+r*.5)*100)/100}
+    save();const y=window.scrollY;renderSyn();window.scrollTo(0,y);if(ok)say(it.s.replace("＿＿",it.a===SYB?it.w[0]:it.a));return}
 });
 app.addEventListener("keydown",e=>{if(view.name==="more"&&PX&&PX.sub==="read"&&e.key==="Enter"){const o=e.target.closest("li[data-rdo]");if(o){PX.ro={l:PX.lv,i:+o.dataset.rdo,pick:[],done:false};renderRead()}}});
 
